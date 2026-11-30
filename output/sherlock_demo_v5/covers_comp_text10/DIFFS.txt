@@ -1,10 +1,10 @@
-1. Ref1 left: Oswald ~120pt cream, safe gaps, tag 34pt, FULL 32pt — no overlap
-2. Ref2 Maritim: Cinzel 76pt brand + 40pt 2-line title, big 1888, FULL 32pt
-3. Ref3 center: Playfair 74pt + Oswald gold title ~64pt + tag 34pt + FULL 34pt
-4. Ref4 cream: script 84pt, Playfair ~82pt stack, tag 34pt, FULL 36pt
-5. Ref5 split: Playfair ~90pt left, tag 32pt, banner FULL 40pt on deep black
-6. Ref1 upper: Oswald ~112pt white left, tag 32pt, FULL 34pt bottom-center
-7. Right-heavy: 1888 left, script+Cinzel title with safe gaps, tag 30pt
-8. Banner focus: Playfair ~76pt, tag 32pt, FULL 44pt on deep banner
-9. Center+badge: Playfair 72pt + Oswald gold title ~60pt + tag 34pt + FULL 34pt
-10. L/R split: left script, right Playfair ~78pt, tag 30pt, FULL 36pt
+1. BBC left: Anton 118–148pt stack, script 92, CRIME pill, bottom bar FULL+credit
+2. BBC center NONE-style: Anton last-word 150pt, script 96, purple CRIME pill
+3. BBC right Links-style: ArchivoBlack 90–122pt right, red CRIME, series yellow
+4. BBC ABC-style: 2-line Anton (78/130), Allura script, purple CRIME
+5. BBC Endless-style: RIPPER'S/NOTEBOOK Anton 120/150, JACK THE yellow micro
+6. BBC Peril-style: JACK 160pt hero word + smaller rest, orange bottom FULL
+7. BBC Sparkling-style: Bebas 110–130 left stack, centered script, credit bar
+8. BBC banner: Anton 86/130 center, FULL 40pt on deep bar, orange rule
+9. BBC mid+badge: Oswald 100–130 center, Playfair gold author, 1888 badge
+10. BBC L/R split: left script+1888, right Anton 100–134, center FULL bar
