@@ -134,15 +134,15 @@ def make_clip(ep: dict, master: Path) -> Path:
         f"[1:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
         f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.28[sm];"
         f"[bg][sm]overlay=0:0:format=auto[base];"
-        # Fit strictly inside user red-box (screenshot 1090x591 → 1280x720):
-        # outer 432,563 370x58; inset so bars never cross the red line
+        # Size kept (360x52); position from newest user screenshot 67ae2090
+        # (right under title text). Mapped red center → overlay 662,592 on 1280x720.
         f"[2:a]aformat=channel_layouts=mono,volume=7,asplit=2[a1][a2];"
         f"[a1]showfreqs=s=360x26:mode=bar:ascale=log:fscale=lin:"
         f"win_size=2048:overlap=0.7:averaging=2:colors=white[top];"
         f"[a2]showfreqs=s=360x26:mode=bar:ascale=log:fscale=lin:"
         f"win_size=2048:overlap=0.7:averaging=2:colors=white,vflip[bot];"
         f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.95[viz];"
-        f"[base][viz]overlay=437:566:format=auto,format=yuv420p[v]"
+        f"[base][viz]overlay=662:592:format=auto,format=yuv420p[v]"
     )
     subprocess.check_call(
         [
@@ -164,8 +164,8 @@ def make_clip(ep: dict, master: Path) -> Path:
 def make_demo(ep: dict, clip: Path) -> Path:
     audio = AUDIO_DIR / ep["audio"]
     # Unique filenames so chat/artifacts cannot serve a stale previous render
-    demo = OUT / "ep11_demo_1min_redbox.mp4"
-    art_demo = ART / "ep11_demo_1min_redbox.mp4"
+    demo = OUT / "ep11_demo_1min_pos2.mp4"
+    art_demo = ART / "ep11_demo_1min_pos2.mp4"
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
@@ -183,8 +183,8 @@ def make_demo(ep: dict, clip: Path) -> Path:
     subprocess.check_call(["cp", "-f", str(demo), str(OUT / "ep11_demo_1min.mp4")])
     subprocess.check_call(["cp", "-f", str(demo), str(ART / "ep11_demo_1min.mp4")])
 
-    frame = OUT / "ep11_bars_redbox_proof.jpg"
-    art_frame = ART / "ep11_bars_redbox_proof.jpg"
+    frame = OUT / "ep11_bars_pos2_proof.jpg"
+    art_frame = ART / "ep11_bars_pos2_proof.jpg"
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
