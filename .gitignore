@@ -7,3 +7,4 @@ output/sherlock_demo_v5/demo_ep01_full/01_full_part_*
 # large local media (download on demand)
 output/sherlock_demo_v5/audio/*.mp3
 output/sherlock_demo_v5/stock/smoke.mp4
+output/sherlock_demo_v5/ep12_demo/*.mp4
