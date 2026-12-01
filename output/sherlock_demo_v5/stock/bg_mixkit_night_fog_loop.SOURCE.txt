@@ -1,0 +1,8 @@
+source_url: https://assets.mixkit.co/videos/9678/9678-720.mp4
+library: Mixkit
+title: Night fog in the city highway
+page: https://mixkit.co/free-stock-video/night-fog-in-the-city-highway-9678/
+license: Mixkit License — free for commercial use including YouTube monetization; no attribution required (attribution appreciated). Do not redistribute as a standalone stock asset.
+derived: 12s 1280x720 H.264 loop trimmed/re-encoded from Mixkit 9678 for repo size
+why: Foggy night scene with soft light flares — closest Mixkit match to competitor ambient BGs for Thames/dead-body mystery.
+usage: Looping blurred ambient background video for Sherlock ep12 1-min demo.

@@ -17,8 +17,14 @@ BG_DIR = ROOT / "episode_bgs"
 OUT = ROOT / "ep12_demo"
 ART = Path("/opt/cursor/artifacts")
 SMOKE = ROOT / "stock" / "smoke.mp4"
-# Looping non-copyright ambient fog video (generated procedural fog/water drift)
-BG_VIDEO = ROOT / "stock" / "bg_fog_ambient.mp4"
+# Mixkit stock night-fog loop (fog + soft light flares) — competitor ambient style.
+# Prefer full Mixkit download when present; fall back to compact committed loop.
+_BG_CANDIDATES = (
+    ROOT / "stock" / "bg_mixkit_night_fog_9678.mp4",
+    ROOT / "stock" / "bg_mixkit_night_fog_loop.mp4",
+)
+BG_VIDEO = next((p for p in _BG_CANDIDATES if p.exists()), _BG_CANDIDATES[-1])
+BG_SOURCE = "https://assets.mixkit.co/videos/9678/9678-720.mp4"
 
 OUT.mkdir(parents=True, exist_ok=True)
 ART.mkdir(parents=True, exist_ok=True)
@@ -148,13 +154,13 @@ def make_clip(ep: dict, ui_path: Path) -> Path:
     clip = OUT / "clip_12_15s.mp4"
     audio = AUDIO_DIR / ep["audio"]
     dark, r, g, b = ep["grade"]
-    # Live video → soft blur (same softness family as GaussianBlur(18) stills)
-    # + Thames murky grade + slight vignette feel via eq
+    # Live Mixkit fog video → soft blur (same family as GaussianBlur(18) stills)
+    # + cold Thames murky grade so highway detail dissolves into flares/fog
     fc = (
         f"[0:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
         f"crop={VW}:{VH},fps={FPS},"
-        f"gblur=sigma=14:steps=2,"
-        f"eq=brightness=-0.12:contrast=1.12:saturation=0.7,"
+        f"gblur=sigma=16:steps=2,"
+        f"eq=brightness=-0.18:contrast=1.15:saturation=0.55,"
         f"colorbalance=rs={r-1:.2f}:gs={g-1:.2f}:bs={b-1:.2f},"
         f"format=rgba,colorchannelmixer=aa=1[bg];"
         f"[1:v]scale={VW}:{VH},format=rgba[ui];"
@@ -236,8 +242,12 @@ def main():
         "title": " ".join(EP["title"]),
         "audio_title": "When the Thames Gave Back Its Dead",
         "bg_video": str(BG_VIDEO),
-        "bg_note": "Looping non-copyright procedural fog/water ambient video (not a still)",
-        "blur": "gblur sigma=14 on live BG video + Thames color grade",
+        "bg_source": BG_SOURCE,
+        "bg_note": (
+            "Mixkit 9678 night fog city highway — looping stock video "
+            "(fog + light flares), Mixkit License, not a still"
+        ),
+        "blur": "gblur sigma=16 on live BG video + cold Thames color grade",
         "layers": "BG video (blurred) → fixed cover/title → smoke → audio bars",
         "demo": str(demo),
         "size": demo.stat().st_size,
