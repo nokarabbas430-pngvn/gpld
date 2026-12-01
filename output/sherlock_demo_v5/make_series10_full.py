@@ -238,17 +238,19 @@ def make_clip(ep: dict, master: Path) -> Path:
     """15s loopable plate: smoke + white mirrored audio bars (competitor style)."""
     clip = OUT / "clips" / f"clip_{ep['n']:02d}_15s.mp4"
     audio = AUDIO_DIR / ep["audio"]
-    # showwaves p2p = centered up/down bars like the user's reference
+    # Mirrored frequency bars (up + down from center) like the user's reference
     fc = (
         f"[0:v]scale={VW}:{VH},fps={FPS},format=rgba[bg];"
         f"[1:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
         f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.28[sm];"
         f"[bg][sm]overlay=0:0:format=auto[base];"
-        f"[2:a]aformat=channel_layouts=mono,volume=8,"
-        f"showfreqs=s=900x130:mode=bar:ascale=log:fscale=log:"
-        f"win_size=2048:overlap=0.75:averaging=3:colors=white|white,"
-        f"format=rgba,colorchannelmixer=aa=0.95[viz];"
-        f"[base][viz]overlay=(W-w)/2:H-h-28:format=auto,format=yuv420p[v]"
+        f"[2:a]aformat=channel_layouts=mono,volume=14,asplit=2[a1][a2];"
+        f"[a1]showfreqs=s=980x72:mode=bar:ascale=log:fscale=lin:"
+        f"win_size=1024:overlap=0.5:averaging=1:colors=white[top];"
+        f"[a2]showfreqs=s=980x72:mode=bar:ascale=log:fscale=lin:"
+        f"win_size=1024:overlap=0.5:averaging=1:colors=white,vflip[bot];"
+        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.98[viz];"
+        f"[base][viz]overlay=(W-w)/2:H-h-22:format=auto,format=yuv420p[v]"
     )
     subprocess.check_call(
         [
