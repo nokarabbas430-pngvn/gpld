@@ -1,0 +1,7 @@
+SERIES 01-10 LOCKED TO USER COVER GRIDS
+Brand: Great Vibes Sherlock Holmes centered
+Labels: AUDIO | CRIME
+Title: Oswald Bold left, per-episode lines
+Subtitle: gold BELOW title (when present)
+Footer: A FULL-CAST MYSTERY AUDIOBOOK
+Refs: refs_user_cover_grids/style_A_grid.jpg + style_B_grid.jpg
