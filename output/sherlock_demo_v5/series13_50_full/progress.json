@@ -1,5 +1,5 @@
 {
-  "done_count": 34,
+  "done_count": 38,
   "done": [
     13,
     14,
@@ -34,14 +34,15 @@
     43,
     44,
     45,
-    46
-  ],
-  "remaining": [
+    46,
     47,
     48,
     49,
     50
   ],
+  "remaining": [],
+  "unique_bg_count": 38,
+  "total_full_bytes": 40882965055,
   "episodes": [
     {
       "n": 13,
@@ -450,6 +451,54 @@
       "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep46_frame.jpg",
       "size": 1243033837,
       "duration": 4547.328
+    },
+    {
+      "n": 47,
+      "title": "TOLD BY THE DOG: THE HOUND'S OTHER MASTER",
+      "full_title": "Told by the Dog: The Hound's Other Master",
+      "bg_video": "mixkit_50861_loop.mp4",
+      "cover": "hd_cover_47.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep47_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep47_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep47_frame.jpg",
+      "size": 1008048431,
+      "duration": 4655.664
+    },
+    {
+      "n": 48,
+      "title": "THREE QUIET CASES FOR A LONG NIGHT",
+      "full_title": "Three Quiet Cases for a Long Night",
+      "bg_video": "mixkit_50936_loop.mp4",
+      "cover": "hd_cover_48.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep48_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep48_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep48_frame.jpg",
+      "size": 1823277957,
+      "duration": 8188.32
+    },
+    {
+      "n": 49,
+      "title": "RAIN ON BAKER STREET",
+      "full_title": "Rain on Baker Street: Three Mysteries to Fall Asleep To",
+      "bg_video": "mixkit_50942_loop.mp4",
+      "cover": "hd_cover_49.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep49_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep49_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep49_frame.jpg",
+      "size": 1895471071,
+      "duration": 7826.616
+    },
+    {
+      "n": 50,
+      "title": "COZY CRIMES: THREE SMALL MYSTERIES FROM THE COUNTRY",
+      "full_title": "Cozy Crimes: Three Small Mysteries from the Country",
+      "bg_video": "mixkit_50943_loop.mp4",
+      "cover": "hd_cover_50.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep50_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep50_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep50_frame.jpg",
+      "size": 2004387338,
+      "duration": 7973.136
     }
   ]
 }
