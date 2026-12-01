@@ -1,0 +1,10 @@
+01. JACK THE / RIPPER'S / NOTEBOOK | sub=WHAT HOLMES SAW IN WHITECHAPEL | art=ep01_bg_clean.jpg | teal
+02. WATSON, / ALONE | sub=THE NIGHT HOLMES DID NOT COME HOME | art=ep02_bg_clean.jpg | navy
+03. IN MY OWN / WORDS | sub=THE CASE WATSON REFUSED TO WRITE | art=ep03_bg_clean.jpg | sepia
+04. THE BAKER / STREET / HOTLINE | sub=LISTENERS BRING HOLMES THEIR MYSTERIES | art=ep04_bg_clean.jpg | amber
+05. WAS THERE A / REAL SHERLOCK / HOLMES? | sub=THE SURGEON, THE SOLDIER, AND THE LIE | art=ep05_bg_clean.jpg | charcoal
+06. HOW A DEAD / VIOLINIST PLAYED / ONE LAST NOTE | sub=None | art=ep06_bg_clean.jpg | burgundy
+07. SEVEN DAYS TO / FIND THE MAN WHO / WAS NEVER BORN | sub=None | art=ep07_bg_clean.jpg | slate
+08. A MILLION / POUNDS / VANISHED | sub=FROM A ROOM WITH NO DOOR | art=ep08_bg_clean.jpg | copper
+09. WHY THE DUCHESS / BURNED HER OWN / PORTRAIT | sub=None | art=ep09_bg_clean.jpg | forest
+10. ONLY ON / TUESDAYS | sub=A POISONER WHO KEPT A CALENDAR | art=ep10_bg_clean.jpg | parchment
