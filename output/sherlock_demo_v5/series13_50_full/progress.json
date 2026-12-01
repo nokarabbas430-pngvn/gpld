@@ -1,5 +1,5 @@
 {
-  "done_count": 14,
+  "done_count": 18,
   "done": [
     13,
     14,
@@ -14,13 +14,13 @@
     23,
     24,
     25,
-    26
-  ],
-  "remaining": [
+    26,
     27,
     28,
     29,
-    30,
+    30
+  ],
+  "remaining": [
     31,
     32,
     33,
@@ -210,6 +210,54 @@
       "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep26_frame.jpg",
       "size": 832812533,
       "duration": 4644.12
+    },
+    {
+      "n": 27,
+      "title": "THE ISLAND THAT POSTED ITS OWN LETTERS",
+      "full_title": "The Island That Posted Its Own Letters",
+      "bg_video": "mixkit_28341_loop.mp4",
+      "cover": "hd_cover_27.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep27_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep27_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep27_frame.jpg",
+      "size": 797957501,
+      "duration": 4500.216
+    },
+    {
+      "n": 28,
+      "title": "WHAT THE ABBEY BELLS RANG FOR",
+      "full_title": "What the Abbey Bells Rang For",
+      "bg_video": "mixkit_28342_loop.mp4",
+      "cover": "hd_cover_28.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep28_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep28_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep28_frame.jpg",
+      "size": 815807704,
+      "duration": 4536.48
+    },
+    {
+      "n": 29,
+      "title": "A SUMMER AT THE SEASIDE, A WINTER'S CRIME",
+      "full_title": "A Summer at the Seaside, A Winter's Crime",
+      "bg_video": "mixkit_30605_loop.mp4",
+      "cover": "hd_cover_29.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep29_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep29_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep29_frame.jpg",
+      "size": 821143345,
+      "duration": 4587.6
+    },
+    {
+      "n": 30,
+      "title": "THE QUARRY THAT SWALLOWED A VILLAGE",
+      "full_title": "The Quarry That Swallowed a Village",
+      "bg_video": "mixkit_3460_loop.mp4",
+      "cover": "hd_cover_30.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep30_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep30_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep30_frame.jpg",
+      "size": 925289218,
+      "duration": 4902.024
     }
   ]
 }
