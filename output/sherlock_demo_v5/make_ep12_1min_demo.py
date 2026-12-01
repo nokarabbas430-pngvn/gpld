@@ -17,6 +17,8 @@ BG_DIR = ROOT / "episode_bgs"
 OUT = ROOT / "ep12_demo"
 ART = Path("/opt/cursor/artifacts")
 SMOKE = ROOT / "stock" / "smoke.mp4"
+# Looping non-copyright ambient fog video (generated procedural fog/water drift)
+BG_VIDEO = ROOT / "stock" / "bg_fog_ambient.mp4"
 
 OUT.mkdir(parents=True, exist_ok=True)
 ART.mkdir(parents=True, exist_ok=True)
@@ -136,24 +138,30 @@ def build_layers(ep: dict) -> tuple[Path, Path, Path]:
     return bg_path, ui_path, out
 
 
-def make_clip(ep: dict, bg_path: Path, ui_path: Path) -> Path:
-    """Animated blurred BG (slow zoom+drift) + fixed cover/title + smoke + bars."""
+def make_clip(ep: dict, ui_path: Path) -> Path:
+    """Real looping BG *video* (blurred) + fixed cover/title + smoke + bars.
+
+    Competitor-style: moving atmosphere behind locked cover/title plate.
+    """
+    if not BG_VIDEO.exists():
+        raise FileNotFoundError(f"Missing BG video: {BG_VIDEO}")
     clip = OUT / "clip_12_15s.mp4"
     audio = AUDIO_DIR / ep["audio"]
-    # 15s @ 20fps = 300 frames; sin period 300 → seamless loop when clip repeats
-    # Scale BG up so zoompan has room to drift without letterboxing
+    dark, r, g, b = ep["grade"]
+    # Live video → soft blur (same softness family as GaussianBlur(18) stills)
+    # + Thames murky grade + slight vignette feel via eq
     fc = (
-        f"[0:v]scale=1600:900,format=rgba,"
-        f"zoompan=z='1.06+0.04*sin(2*PI*on/300)':"
-        f"x='(iw-iw/zoom)/2+40*sin(2*PI*on/300)':"
-        f"y='(ih-ih/zoom)/2+24*cos(2*PI*on/300)':"
-        f"d=1:s={VW}x{VH}:fps={FPS},"
-        f"format=rgba[bg];"
+        f"[0:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
+        f"crop={VW}:{VH},fps={FPS},"
+        f"gblur=sigma=14:steps=2,"
+        f"eq=brightness=-0.12:contrast=1.12:saturation=0.7,"
+        f"colorbalance=rs={r-1:.2f}:gs={g-1:.2f}:bs={b-1:.2f},"
+        f"format=rgba,colorchannelmixer=aa=1[bg];"
         f"[1:v]scale={VW}:{VH},format=rgba[ui];"
-        f"[bg][ui]overlay=0:0:format=auto[still];"
+        f"[bg][ui]overlay=0:0:format=auto[plated];"
         f"[2:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
         f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.28[sm];"
-        f"[still][sm]overlay=0:0:format=auto[base];"
+        f"[plated][sm]overlay=0:0:format=auto[base];"
         f"[3:a]aformat=channel_layouts=mono,volume=7,asplit=2[a1][a2];"
         f"[a1]showfreqs=s=360x26:mode=bar:ascale=log:fscale=lin:"
         f"win_size=2048:overlap=0.7:averaging=2:colors=white[top];"
@@ -165,7 +173,7 @@ def make_clip(ep: dict, bg_path: Path, ui_path: Path) -> Path:
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-            "-loop", "1", "-i", str(bg_path),
+            "-stream_loop", "-1", "-i", str(BG_VIDEO),
             "-loop", "1", "-i", str(ui_path),
             "-stream_loop", "-1", "-i", str(SMOKE),
             "-ss", "0", "-t", "15", "-i", str(audio),
@@ -182,8 +190,8 @@ def make_clip(ep: dict, bg_path: Path, ui_path: Path) -> Path:
 
 def make_demo(ep: dict, clip: Path) -> Path:
     audio = AUDIO_DIR / ep["audio"]
-    demo = OUT / "ep12_demo_1min_motion.mp4"
-    art_demo = ART / "ep12_demo_1min_motion.mp4"
+    demo = OUT / "ep12_demo_1min_bgvideo.mp4"
+    art_demo = ART / "ep12_demo_1min_bgvideo.mp4"
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
@@ -200,9 +208,9 @@ def make_demo(ep: dict, clip: Path) -> Path:
     subprocess.check_call(["cp", "-f", str(demo), str(OUT / "ep12_demo_1min.mp4")])
     subprocess.check_call(["cp", "-f", str(demo), str(ART / "ep12_demo_1min.mp4")])
 
-    # Two frames far apart — pixel diff proves BG motion (cover/title stay put)
-    f0 = ART / "ep12_motion_t2.jpg"
-    f1 = ART / "ep12_motion_t12.jpg"
+    # Two frames far apart — prove live BG *video* motion (cover stays put)
+    f0 = ART / "ep12_bgvideo_t2.jpg"
+    f1 = ART / "ep12_bgvideo_t12.jpg"
     for ss, dest in (("2", f0), ("12", f1)):
         subprocess.check_call(
             [
@@ -217,23 +225,24 @@ def make_demo(ep: dict, clip: Path) -> Path:
 
 
 def main():
-    print("EP12 layers...", flush=True)
-    bg_path, ui_path, master = build_layers(EP)
-    print("EP12 clip (animated BG + smoke + viz)...", flush=True)
-    clip = make_clip(EP, bg_path, ui_path)
+    print("EP12 UI layers...", flush=True)
+    _bg_still, ui_path, master = build_layers(EP)
+    print("EP12 clip (BG VIDEO + blur + smoke + viz)...", flush=True)
+    clip = make_clip(EP, ui_path)
     print("EP12 1min demo...", flush=True)
     demo = make_demo(EP, clip)
     info = {
         "n": 12,
         "title": " ".join(EP["title"]),
         "audio_title": "When the Thames Gave Back Its Dead",
-        "bg": "bg_ep12.jpg — unique murky Thames river/moon/lamp plate (not ep11 letters desk)",
-        "blur": "GaussianBlur(18) + grade + vignette (same as series10/ep11)",
-        "bg_motion": "slow zoom+drift zoompan on BG only; cover/title fixed; smoke + bars",
+        "bg_video": str(BG_VIDEO),
+        "bg_note": "Looping non-copyright procedural fog/water ambient video (not a still)",
+        "blur": "gblur sigma=14 on live BG video + Thames color grade",
+        "layers": "BG video (blurred) → fixed cover/title → smoke → audio bars",
         "demo": str(demo),
         "size": demo.stat().st_size,
         "duration": DEMO_SECS,
-        "artifact": str(ART / "ep12_demo_1min_motion.mp4"),
+        "artifact": str(ART / "ep12_demo_1min_bgvideo.mp4"),
         "frame": str(ART / "ep12_demo_frame.jpg"),
     }
     (OUT / "manifest.json").write_text(json.dumps(info, indent=2))
