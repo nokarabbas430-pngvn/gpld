@@ -1,0 +1,8 @@
+PERMANENT TYPOGRAPHY LOCK
+Brand: Great Vibes Sherlock Holmes centered y=115
+Labels: AUDIO|CRIME at (60,45)
+Sub: gold left x=65 y=235
+Title: Oswald Bold left x=65 y=300 max_w=570
+  Lines: ['JACK THE', "RIPPER'S", 'NOTEBOOK']
+Footer: black strip h=75
+Variation ONLY via artwork + palette + subtitle wording.

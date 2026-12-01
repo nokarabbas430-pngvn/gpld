@@ -1,0 +1,21 @@
+1. 01 Bebas left | teal_gold | brand upper-left | HOLMES INVESTIGATES
+2. 02 Archivo center | burgundy | Allura brand top-center | CASE
+3. 03 Cinzel upper-left | navy_silver | Pinyon brand | serif subtitle
+4. 04 Anton lower-left hero NOTEBOOK | charcoal | brand top-right
+5. 05 Playfair center | forest | Allura brand | Baker Street Archives
+6. 06 Oswald right stack | sepia | brand upper-left | gloves art
+7. 07 Libre Baskerville mid | slate_amber | small centered brand | poison art
+8. 08 Bebas asymmetric THE/RIPPER'S/NOTEBOOK | midnight | Pinyon | rain pages
+9. 09 Cinzel literary center | copper_black | Allura | magnifier desk
+10. 10 Playfair restrained left | parchment | small brand | fog doorway
+
+ANTI-REPETITION CHECK (vs previous):
+2 vs 1: 01 Bebas left  →  02 Archivo center
+3 vs 2: 02 Archivo center  →  03 Cinzel upper-left
+4 vs 3: 03 Cinzel upper-left  →  04 Anton lower-left hero NOTEBOOK
+5 vs 4: 04 Anton lower-left hero NOTEBOOK  →  05 Playfair center
+6 vs 5: 05 Playfair center  →  06 Oswald right stack
+7 vs 6: 06 Oswald right stack  →  07 Libre Baskerville mid
+8 vs 7: 07 Libre Baskerville mid  →  08 Bebas asymmetric THE/RIPPER'S/NOTEBOOK
+9 vs 8: 08 Bebas asymmetric THE/RIPPER'S/NOTEBOOK  →  09 Cinzel literary center
+10 vs 9: 09 Cinzel literary center  →  10 Playfair restrained left
