@@ -135,12 +135,13 @@ def make_clip(ep: dict, master: Path) -> Path:
         f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.28[sm];"
         f"[bg][sm]overlay=0:0:format=auto[base];"
         f"[2:a]aformat=channel_layouts=mono,volume=14,asplit=2[a1][a2];"
-        f"[a1]showfreqs=s=980x72:mode=bar:ascale=log:fscale=lin:"
+        # Compact mirrored bars — smaller than full-width so cover footer stays readable
+        f"[a1]showfreqs=s=420x28:mode=bar:ascale=log:fscale=lin:"
         f"win_size=1024:overlap=0.5:averaging=1:colors=white[top];"
-        f"[a2]showfreqs=s=980x72:mode=bar:ascale=log:fscale=lin:"
+        f"[a2]showfreqs=s=420x28:mode=bar:ascale=log:fscale=lin:"
         f"win_size=1024:overlap=0.5:averaging=1:colors=white,vflip[bot];"
-        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.98[viz];"
-        f"[base][viz]overlay=(W-w)/2:H-h-22:format=auto,format=yuv420p[v]"
+        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.95[viz];"
+        f"[base][viz]overlay=(W-w)/2:H-h-16:format=auto,format=yuv420p[v]"
     )
     subprocess.check_call(
         [
