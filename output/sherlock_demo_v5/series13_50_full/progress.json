@@ -1,5 +1,5 @@
 {
-  "done_count": 10,
+  "done_count": 14,
   "done": [
     13,
     14,
@@ -10,13 +10,13 @@
     19,
     20,
     21,
-    22
-  ],
-  "remaining": [
+    22,
     23,
     24,
     25,
-    26,
+    26
+  ],
+  "remaining": [
     27,
     28,
     29,
@@ -162,6 +162,54 @@
       "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep22_frame.jpg",
       "size": 1243150058,
       "duration": 4323.336
+    },
+    {
+      "n": 23,
+      "title": "BENEATH THE ICE AT ST. MORITZ",
+      "full_title": "Beneath the Ice at St. Moritz",
+      "bg_video": "mixkit_1967_loop.mp4",
+      "cover": "hd_cover_23.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep23_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep23_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep23_frame.jpg",
+      "size": 839791968,
+      "duration": 4804.944
+    },
+    {
+      "n": 24,
+      "title": "THE LIGHTHOUSE KEEPER'S SECOND LOGBOOK",
+      "full_title": "The Lighthouse Keeper's Second Logbook",
+      "bg_video": "mixkit_1968_loop.mp4",
+      "cover": "hd_cover_24.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep24_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep24_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep24_frame.jpg",
+      "size": 810231706,
+      "duration": 4655.712
+    },
+    {
+      "n": 25,
+      "title": "A WEDDING IN THE HOUSE THAT HATED GUESTS",
+      "full_title": "A Wedding in the House That Hated Guests",
+      "bg_video": "mixkit_22728_loop.mp4",
+      "cover": "hd_cover_25.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep25_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep25_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep25_frame.jpg",
+      "size": 764499590,
+      "duration": 4435.992
+    },
+    {
+      "n": 26,
+      "title": "EVERY WINDOW DARK ON WIMPOLE STREET",
+      "full_title": "Every Window Dark on Wimpole Street",
+      "bg_video": "mixkit_22729_loop.mp4",
+      "cover": "hd_cover_26.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep26_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep26_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep26_frame.jpg",
+      "size": 832812533,
+      "duration": 4644.12
     }
   ]
 }
