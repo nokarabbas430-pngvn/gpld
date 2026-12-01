@@ -23,7 +23,11 @@ DUR = 120
 FPS = 30
 
 GV = str(FONT / "GreatVibes-Regular.ttf")
-OSW = str(FONT / "Oswald-Bold.ttf")
+# Stronger display fonts for side title (user asked font fix)
+TITLE = str(FONT / "Anton-Regular.ttf")
+if not Path(TITLE).exists():
+    TITLE = str(FONT / "BebasNeue-Regular.ttf")
+SUB = str(FONT / "Oswald-SemiBold.ttf")
 SAB = "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"
 
 
@@ -90,28 +94,35 @@ def build_master_frame(bg_path: Path) -> Path:
     base.alpha_composite(frame, (cx - 9, cy - 9))
     base.alpha_composite(cover, (cx, cy))
 
-    tx = 900
+    # Text block sits in the RIGHT half, nudged toward cover (not stuck far-left
+    # of empty space). No AUDIO/CRIME. No bottom footer clutter.
+    tx = 820
     white = (255, 255, 255, 255)
     ivory = (255, 248, 235, 255)
-    gold = (210, 170, 75, 255)
-    muted = (210, 210, 210, 235)
+    gold = (220, 180, 90, 255)
 
-    ink(d, (tx, 200), "AUDIO  ·  CRIME", F(SAB, 30), gold, 2)
-    ink(d, (tx, 265), "Sherlock Holmes", F(GV, 96), ivory, 4)
+    # Vertically center the text stack in the right column
+    brand = "Sherlock Holmes"
+    lines = ["JACK THE", "RIPPER'S", "NOTEBOOK"]
+    sub = "WHAT HOLMES SAW IN WHITECHAPEL"
+    f_brand = F(GV, 88)
+    f_title = F(TITLE, 108)
+    f_sub = F(SUB, 28)
 
-    y = 400
-    for line in ("JACK THE", "RIPPER'S", "NOTEBOOK"):
-        ink(d, (tx, y), line, F(OSW, 90), white, 5)
-        y += 96
+    stack_h = 88 + 28 + sum(110 for _ in lines) + 36 + 40
+    y0 = (H - stack_h) // 2 - 20
 
-    ink(d, (tx, y + 20), "WHAT HOLMES SAW IN WHITECHAPEL", F(SAB, 30), gold, 2)
-    ink(d, (tx, H - 170), "A FULL-CAST MYSTERY AUDIOBOOK", F(SAB, 26), muted, 2)
-    ink(d, (tx, H - 125), "DEMO  ·  2 MINUTES", F(SAB, 22), (170, 170, 170, 230), 2)
+    ink(d, (tx, y0), brand, f_brand, ivory, 4)
+    y = y0 + 110
+    for line in lines:
+        ink(d, (tx, y), line, f_title, white, 5)
+        y += 108
+    ink(d, (tx, y + 18), sub, f_sub, gold, 2)
 
     path = OUT_DIR / "master_frame.png"
     base.convert("RGB").save(path, quality=95)
-    # also larger canvas for gentle Ken Burns crop
-    big = base.convert("RGB").resize((int(W * 1.12), int(H * 1.12)), Image.Resampling.LANCZOS)
+    # Mild oversize only — keep cover+text safely in frame during Ken Burns
+    big = base.convert("RGB").resize((int(W * 1.04), int(H * 1.04)), Image.Resampling.LANCZOS)
     big_path = OUT_DIR / "master_frame_big.jpg"
     big.save(big_path, quality=94)
     return big_path
@@ -123,11 +134,9 @@ def main():
 
     out_mp4 = OUT_DIR / "01_demo_2min_cover_text.mp4"
     frames = DUR * FPS
-    # Slow Ken Burns drift across oversized master
-    zexpr = f"min(1.12,1+0.12*{frames}/on)"  # won't work - need linear
-    # zoom from 1.0 to ~1.08 over duration
+    # Very gentle Ken Burns so cover + text stay fully in frame
     filter_v = (
-        f"zoompan=z='1+0.08*on/{frames}':"
+        f"zoompan=z='1+0.03*on/{frames}':"
         f"x='(iw-iw/zoom)/2':"
         f"y='(ih-ih/zoom)/2':"
         f"d=1:s={W}x{H}:fps={FPS},"
