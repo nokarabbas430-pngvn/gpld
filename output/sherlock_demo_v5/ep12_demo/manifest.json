@@ -4,9 +4,10 @@
   "audio_title": "When the Thames Gave Back Its Dead",
   "bg": "bg_ep12.jpg \u2014 unique murky Thames river/moon/lamp plate (not ep11 letters desk)",
   "blur": "GaussianBlur(18) + grade + vignette (same as series10/ep11)",
-  "demo": "/workspace/output/sherlock_demo_v5/ep12_demo/ep12_demo_1min.mp4",
-  "size": 10965092,
+  "bg_motion": "slow zoom+drift zoompan on BG only; cover/title fixed; smoke + bars",
+  "demo": "/workspace/output/sherlock_demo_v5/ep12_demo/ep12_demo_1min_motion.mp4",
+  "size": 11088566,
   "duration": 60,
-  "artifact": "/opt/cursor/artifacts/ep12_demo_1min.mp4",
+  "artifact": "/opt/cursor/artifacts/ep12_demo_1min_motion.mp4",
   "frame": "/opt/cursor/artifacts/ep12_demo_frame.jpg"
 }
