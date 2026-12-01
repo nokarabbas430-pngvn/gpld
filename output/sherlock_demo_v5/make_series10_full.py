@@ -235,21 +235,30 @@ def audio_dur(path: Path) -> float:
 
 
 def make_clip(ep: dict, master: Path) -> Path:
+    """15s loopable plate: smoke + white mirrored audio bars (competitor style)."""
     clip = OUT / "clips" / f"clip_{ep['n']:02d}_15s.mp4"
+    audio = AUDIO_DIR / ep["audio"]
+    # showwaves p2p = centered up/down bars like the user's reference
     fc = (
         f"[0:v]scale={VW}:{VH},fps={FPS},format=rgba[bg];"
         f"[1:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
-        f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.30[sm];"
-        f"[bg][sm]overlay=0:0,format=yuv420p[v]"
+        f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.28[sm];"
+        f"[bg][sm]overlay=0:0:format=auto[base];"
+        f"[2:a]aformat=channel_layouts=mono,volume=8,"
+        f"showfreqs=s=900x130:mode=bar:ascale=log:fscale=log:"
+        f"win_size=2048:overlap=0.75:averaging=3:colors=white|white,"
+        f"format=rgba,colorchannelmixer=aa=0.95[viz];"
+        f"[base][viz]overlay=(W-w)/2:H-h-28:format=auto,format=yuv420p[v]"
     )
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
             "-loop", "1", "-i", str(master),
             "-stream_loop", "-1", "-i", str(SMOKE),
-            "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono",
+            "-ss", "0", "-t", "15", "-i", str(audio),
             "-filter_complex", fc,
-            "-map", "[v]", "-map", "2:a", "-t", "15",
+            "-map", "[v]", "-map", "2:a",
+            "-t", "15",
             "-c:v", "libx264", "-preset", "ultrafast", "-crf", "24",
             "-c:a", "aac", "-b:a", "64k",
             str(clip),
