@@ -1,5 +1,5 @@
 {
-  "done_count": 28,
+  "done_count": 34,
   "done": [
     13,
     14,
@@ -28,15 +28,15 @@
     37,
     38,
     39,
-    40
-  ],
-  "remaining": [
+    40,
     41,
     42,
     43,
     44,
     45,
-    46,
+    46
+  ],
+  "remaining": [
     47,
     48,
     49,
@@ -378,6 +378,78 @@
       "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep40_frame.jpg",
       "size": 899223101,
       "duration": 5005.464
+    },
+    {
+      "n": 41,
+      "title": "THE TELEGRAM THAT ARRIVED TOO LATE",
+      "full_title": "The Telegram That Arrived Too Late",
+      "bg_video": "mixkit_45298_loop.mp4",
+      "cover": "hd_cover_41.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep41_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep41_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep41_frame.jpg",
+      "size": 966809270,
+      "duration": 4996.608
+    },
+    {
+      "n": 42,
+      "title": "DINNER WITH A MURDERER",
+      "full_title": "Dinner with a Murderer",
+      "bg_video": "mixkit_45600_loop.mp4",
+      "cover": "hd_cover_42.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep42_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep42_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep42_frame.jpg",
+      "size": 1017422934,
+      "duration": 4721.256
+    },
+    {
+      "n": 43,
+      "title": "ONE CIGARETTE MISSING FROM THE CASE",
+      "full_title": "One Cigarette Missing from the Case",
+      "bg_video": "mixkit_45676_loop.mp4",
+      "cover": "hd_cover_43.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep43_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep43_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep43_frame.jpg",
+      "size": 991322375,
+      "duration": 4917.672
+    },
+    {
+      "n": 44,
+      "title": "WHY THE CLOCK STRUCK THIRTEEN",
+      "full_title": "Why the Clock Struck Thirteen",
+      "bg_video": "mixkit_46119_loop.mp4",
+      "cover": "hd_cover_44.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep44_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep44_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep44_frame.jpg",
+      "size": 797447215,
+      "duration": 4732.008
+    },
+    {
+      "n": 45,
+      "title": "MORIARTY'S APPRENTICE",
+      "full_title": "Moriarty's Apprentice",
+      "bg_video": "mixkit_47655_loop.mp4",
+      "cover": "hd_cover_45.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep45_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep45_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep45_frame.jpg",
+      "size": 963071898,
+      "duration": 4986.888
+    },
+    {
+      "n": 46,
+      "title": "IRENE ADLER WRITES BACK",
+      "full_title": "Irene Adler Writes Back",
+      "bg_video": "mixkit_48288_loop.mp4",
+      "cover": "hd_cover_46.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep46_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep46_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep46_frame.jpg",
+      "size": 1243033837,
+      "duration": 4547.328
     }
   ]
 }
