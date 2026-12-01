@@ -1,0 +1,13 @@
+STRICT SERIES: identical typography grid on all 10.
+Only artwork, palette, CRIME badge color, and subtitle change.
+
+1. FIXED GRID | sub=HOLMES INVESTIGATES | palette=london_teal | art=noface_01_notebook_alley.jpg
+2. FIXED GRID | sub=A SHERLOCK HOLMES CASE | palette=whitechapel | art=noface_02_closed_journal.jpg
+3. FIXED GRID | sub=WHAT HOLMES SAW IN WHITECHAPEL | palette=crime | art=noface_03_map_clues.jpg
+4. FIXED GRID | sub=THE VICTORIAN MURDER MYSTERY | palette=amber | art=noface_04_newspaper_desk.jpg
+5. FIXED GRID | sub=HOLMES INVESTIGATES | palette=navy | art=noface_05_lamp_empty_street.jpg
+6. FIXED GRID | sub=A SHERLOCK HOLMES CASE | palette=whitechapel | art=noface_06_gloves_notebook.jpg
+7. FIXED GRID | sub=WHAT HOLMES SAW IN WHITECHAPEL | palette=london_teal | art=noface_07_apothecary_book.jpg
+8. FIXED GRID | sub=THE VICTORIAN MURDER MYSTERY | palette=navy | art=noface_08_rain_pages.jpg
+9. FIXED GRID | sub=HOLMES INVESTIGATES | palette=crime | art=noface_09_magnifier_clues.jpg
+10. FIXED GRID | sub=A SHERLOCK HOLMES CASE | palette=amber | art=noface_10_fog_doorway.jpg
