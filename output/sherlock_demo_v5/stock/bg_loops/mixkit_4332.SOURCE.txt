@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/4332/4332-720.mp4
+library: Mixkit
+slug: times-square-during-a-rainy-night
+category: night
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

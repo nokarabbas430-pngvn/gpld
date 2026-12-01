@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/1965/1965-720.mp4
+library: Mixkit
+slug: swirling-smoke-with-black-background
+category: smoke
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

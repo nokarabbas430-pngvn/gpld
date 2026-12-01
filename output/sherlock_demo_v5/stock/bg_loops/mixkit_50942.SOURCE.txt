@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/50942/50942-720.mp4
+library: Mixkit
+slug: the-white-mist-rapidly-travels-over-a-white-backgorund
+category: fog
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop
