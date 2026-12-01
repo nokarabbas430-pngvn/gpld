@@ -1,0 +1,71 @@
+{
+  "done_count": 2,
+  "done": [
+    13,
+    14
+  ],
+  "remaining": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50
+  ],
+  "episodes": [
+    {
+      "n": 13,
+      "title": "AN HEIRESS, A HANGMAN, AND A MISSING WILL",
+      "full_title": "An Heiress, a Hangman, and a Missing Will",
+      "bg_video": "mixkit_1164_loop.mp4",
+      "cover": "hd_cover_13.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep13_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep13_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep13_frame.jpg",
+      "size": 1724945796,
+      "duration": 6579.6
+    },
+    {
+      "n": 14,
+      "title": "MYCROFT'S LAST REQUEST",
+      "full_title": "Mycroft's Last Request",
+      "bg_video": "mixkit_1610_loop.mp4",
+      "cover": "hd_cover_14.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep14_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep14_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep14_frame.jpg",
+      "size": 1136385925,
+      "duration": 6731.232
+    }
+  ]
+}
