@@ -1,5 +1,5 @@
 {
-  "done_count": 24,
+  "done_count": 28,
   "done": [
     13,
     14,
@@ -24,13 +24,13 @@
     33,
     34,
     35,
-    36
-  ],
-  "remaining": [
+    36,
     37,
     38,
     39,
-    40,
+    40
+  ],
+  "remaining": [
     41,
     42,
     43,
@@ -330,6 +330,54 @@
       "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep36_frame.jpg",
       "size": 1310029745,
       "duration": 5835.816
+    },
+    {
+      "n": 37,
+      "title": "ONE ROOM, ONE CANDLE, ONE LIE",
+      "full_title": "One Room, One Candle, One Lie",
+      "bg_video": "mixkit_4331_loop.mp4",
+      "cover": "hd_cover_37.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep37_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep37_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep37_frame.jpg",
+      "size": 848520564,
+      "duration": 4464.072
+    },
+    {
+      "n": 38,
+      "title": "THE GUEST WHO ARRIVED BEFORE HIS INVITATION",
+      "full_title": "The Guest Who Arrived Before His Invitation",
+      "bg_video": "mixkit_4332_loop.mp4",
+      "cover": "hd_cover_38.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep38_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep38_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep38_frame.jpg",
+      "size": 1007024735,
+      "duration": 4624.032
+    },
+    {
+      "n": 39,
+      "title": "A KNOCK AFTER MIDNIGHT",
+      "full_title": "A Knock After Midnight",
+      "bg_video": "mixkit_4422_loop.mp4",
+      "cover": "hd_cover_39.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep39_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep39_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep39_frame.jpg",
+      "size": 773475076,
+      "duration": 4624.728
+    },
+    {
+      "n": 40,
+      "title": "WHAT HOLMES DEDUCED FROM A WET UMBRELLA",
+      "full_title": "What Holmes Deduced from a Wet Umbrella",
+      "bg_video": "mixkit_45020_loop.mp4",
+      "cover": "hd_cover_40.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep40_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep40_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep40_frame.jpg",
+      "size": 899223101,
+      "duration": 5005.464
     }
   ]
 }
