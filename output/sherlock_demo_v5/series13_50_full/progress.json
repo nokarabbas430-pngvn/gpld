@@ -1,14 +1,14 @@
 {
-  "done_count": 2,
+  "done_count": 6,
   "done": [
     13,
-    14
-  ],
-  "remaining": [
+    14,
     15,
     16,
     17,
-    18,
+    18
+  ],
+  "remaining": [
     19,
     20,
     21,
@@ -66,6 +66,54 @@
       "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep14_frame.jpg",
       "size": 1136385925,
       "duration": 6731.232
+    },
+    {
+      "n": 15,
+      "title": "THE CASE I NEVER TOLD HOLMES I'D SOLVED",
+      "full_title": "From My Notebook: The Case I Never Told Holmes I'd Solved",
+      "bg_video": "mixkit_1704_loop.mp4",
+      "cover": "hd_cover_15.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep15_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep15_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep15_frame.jpg",
+      "size": 1038741248,
+      "duration": 5299.2
+    },
+    {
+      "n": 16,
+      "title": "A SURGEON'S HANDS",
+      "full_title": "A Surgeon's Hands: What I Saw at St. Bart's Before Baker Street",
+      "bg_video": "mixkit_18052_loop.mp4",
+      "cover": "hd_cover_16.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep16_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep16_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep16_frame.jpg",
+      "size": 1072438368,
+      "duration": 4555.68
+    },
+    {
+      "n": 17,
+      "title": "THE PATIENT WHO KNEW TOMORROW'S NEWS",
+      "full_title": "The Patient Who Knew Tomorrow's News",
+      "bg_video": "mixkit_18308_loop.mp4",
+      "cover": "hd_cover_17.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep17_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep17_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep17_frame.jpg",
+      "size": 1050131135,
+      "duration": 5422.248
+    },
+    {
+      "n": 18,
+      "title": "WHAT THE DOG REFUSED TO SMELL",
+      "full_title": "What the Dog Refused to Smell",
+      "bg_video": "mixkit_18312_loop.mp4",
+      "cover": "hd_cover_18.jpg",
+      "full": "/workspace/output/sherlock_demo_v5/series13_50_full/full/ep18_full.mp4",
+      "preview": "/workspace/output/sherlock_demo_v5/series13_50_full/previews/ep18_preview_30s.mp4",
+      "frame": "/workspace/output/sherlock_demo_v5/series13_50_full/frames/ep18_frame.jpg",
+      "size": 1058796340,
+      "duration": 4854.384
     }
   ]
 }
