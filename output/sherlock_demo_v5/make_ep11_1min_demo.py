@@ -134,14 +134,14 @@ def make_clip(ep: dict, master: Path) -> Path:
         f"[1:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
         f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.28[sm];"
         f"[bg][sm]overlay=0:0:format=auto[base];"
-        f"[2:a]aformat=channel_layouts=mono,volume=14,asplit=2[a1][a2];"
-        # Compact mirrored bars — smaller than full-width so cover footer stays readable
-        f"[a1]showfreqs=s=420x28:mode=bar:ascale=log:fscale=lin:"
-        f"win_size=1024:overlap=0.5:averaging=1:colors=white[top];"
-        f"[a2]showfreqs=s=420x28:mode=bar:ascale=log:fscale=lin:"
-        f"win_size=1024:overlap=0.5:averaging=1:colors=white,vflip[bot];"
-        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.95[viz];"
-        f"[base][viz]overlay=(W-w)/2:H-h-16:format=auto,format=yuv420p[v]"
+        # Thin mirrored strip (~1/6 width, ~20px tall) — not a full-width block
+        f"[2:a]aformat=channel_layouts=mono,volume=5,asplit=2[a1][a2];"
+        f"[a1]showfreqs=s=220x10:mode=bar:ascale=log:fscale=lin:"
+        f"win_size=2048:overlap=0.7:averaging=3:colors=white[top];"
+        f"[a2]showfreqs=s=220x10:mode=bar:ascale=log:fscale=lin:"
+        f"win_size=2048:overlap=0.7:averaging=3:colors=white,vflip[bot];"
+        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.90[viz];"
+        f"[base][viz]overlay=(W-w)/2:H-h-14:format=auto,format=yuv420p[v]"
     )
     subprocess.check_call(
         [
@@ -162,8 +162,9 @@ def make_clip(ep: dict, master: Path) -> Path:
 
 def make_demo(ep: dict, clip: Path) -> Path:
     audio = AUDIO_DIR / ep["audio"]
-    demo = OUT / "ep11_demo_1min.mp4"
-    art_demo = ART / "ep11_demo_1min.mp4"
+    # Unique filenames so chat/artifacts cannot serve a stale previous render
+    demo = OUT / "ep11_demo_1min_thinbars.mp4"
+    art_demo = ART / "ep11_demo_1min_thinbars.mp4"
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
@@ -177,16 +178,21 @@ def make_demo(ep: dict, clip: Path) -> Path:
         ]
     )
     subprocess.check_call(["cp", "-f", str(demo), str(art_demo)])
+    # keep legacy names updated too
+    subprocess.check_call(["cp", "-f", str(demo), str(OUT / "ep11_demo_1min.mp4")])
+    subprocess.check_call(["cp", "-f", str(demo), str(ART / "ep11_demo_1min.mp4")])
 
-    frame = OUT / "ep11_demo_frame.jpg"
-    art_frame = ART / "ep11_demo_frame.jpg"
+    frame = OUT / "ep11_bars_proof.jpg"
+    art_frame = ART / "ep11_bars_proof.jpg"
     subprocess.check_call(
         [
             "ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-            "-ss", "8", "-i", str(demo), "-frames:v", "1", str(frame),
+            "-ss", "3", "-i", str(demo), "-frames:v", "1", "-q:v", "2", str(frame),
         ]
     )
     subprocess.check_call(["cp", "-f", str(frame), str(art_frame)])
+    subprocess.check_call(["cp", "-f", str(frame), str(OUT / "ep11_demo_frame.jpg")])
+    subprocess.check_call(["cp", "-f", str(frame), str(ART / "ep11_demo_frame.jpg")])
     return demo
 
 
