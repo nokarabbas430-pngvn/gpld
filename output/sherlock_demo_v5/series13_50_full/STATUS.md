@@ -49,3 +49,7 @@
 ## Notes
 - Full MP4s gitignored under `series13_50_full/full/` (~39GB total).
 - Template matches ep12: live BG video + blur + smoke + cover left / title right + bars.
+
+## GoFile
+
+**All 38 full videos (one folder):** https://gofile.io/d/yBiFf8yY
