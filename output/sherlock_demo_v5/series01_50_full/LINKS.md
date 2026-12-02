@@ -1,6 +1,8 @@
-# Sherlock Holmes Episodes 01–50 — GoFile (Complete)
+# Sherlock Holmes Episodes 01–50 — GoFile (Complete, verified)
 
-**Folder (all 50 full videos, numbered 01–50):** https://gofile.io/d/noJUcf4Y
+**Folder (exactly 50 full videos, numbered 01–50, no duplicates):** https://gofile.io/d/noJUcf4Y
+
+Verified: 50/50 unique episodes; duplicate 08–11 copies and test `.txt` files removed; names normalized to `NN_Title.mp4`.
 
 | # | File |
 |---|------|
