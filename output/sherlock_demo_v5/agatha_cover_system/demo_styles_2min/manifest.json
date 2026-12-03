@@ -1,0 +1,11 @@
+{
+  "title": "The Mysterious Affair at Styles",
+  "duration_sec": 120,
+  "cover": "/workspace/output/sherlock_demo_v5/agatha_cover_system/covers/01_mysterious_affair_at_styles_1080.jpg",
+  "audio": "/tmp/yt_analysis/audio/01_mysterious_affair_at_styles.mp3",
+  "bg_video": "/workspace/output/sherlock_demo_v5/stock/bg_mixkit_night_fog_9678.mp4",
+  "demo": "/workspace/output/sherlock_demo_v5/agatha_cover_system/demo_styles_2min/01_mysterious_affair_at_styles_demo_2min.mp4",
+  "artifact": "/opt/cursor/artifacts/01_mysterious_affair_at_styles_demo_2min.mp4",
+  "size_mb": 24.11,
+  "layout": "LEFT cover | RIGHT BBC title stack | live fog BG + smoke + gold audio bars"
+}
