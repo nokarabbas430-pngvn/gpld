@@ -1,0 +1,58 @@
+# Sherlock Holmes Episodes 01–50 — GoFile (Complete, verified)
+
+**Folder (exactly 50 full videos, numbered 01–50, no duplicates):** https://gofile.io/d/noJUcf4Y
+
+Verified: 50/50 unique episodes; duplicate 08–11 copies and test `.txt` files removed; names normalized to `NN_Title.mp4`.
+
+| # | File |
+|---|------|
+| 01 | `01_Jack_the_Rippers_Notebook.mp4` |
+| 02 | `02_Watson_Alone.mp4` |
+| 03 | `03_In_My_Own_Words.mp4` |
+| 04 | `04_The_Baker_Street_Hotline.mp4` |
+| 05 | `05_Was_There_a_Real_Sherlock_Holmes.mp4` |
+| 06 | `06_How_a_Dead_Violinist_Played_One_Last_Note.mp4` |
+| 07 | `07_Seven_Days_to_Find_the_Man_Who_Was_Never_Born.mp4` |
+| 08 | `08_A_Million_Pounds_Vanished.mp4` |
+| 09 | `09_Why_the_Duchess_Burned_Her_Own_Portrait.mp4` |
+| 10 | `10_Only_on_Tuesdays.mp4` |
+| 11 | `11_Nine_Letters_One_Liar.mp4` |
+| 12 | `12_When_the_Thames_Gave_Back_Its_Dead.mp4` |
+| 13 | `13_ANHEIRESSA_HANGMANANDA_MISSINGWILL.mp4` |
+| 14 | `14_MYCROFTS_LASTREQUEST.mp4` |
+| 15 | `15_THECASEINEVER_TOLDHOLMES_IDSOLVED.mp4` |
+| 16 | `16_ASURGEONS_HANDS.mp4` |
+| 17 | `17_THEPATIENTWHO_KNEWTOMORROWS_NEWS.mp4` |
+| 18 | `18_WHATTHEDOG_REFUSEDTO_SMELL.mp4` |
+| 19 | `19_MYWIFES_FIRSTCASE.mp4` |
+| 20 | `20_THREEFUNERALS_ANDNOBODY.mp4` |
+| 21 | `21_HEREMEMBERED_BEINGMURDERED.mp4` |
+| 22 | `22_WHYIKEPTTHIS_FILELOCKEDFOR_THIRTYYEARS.mp4` |
+| 23 | `23_BENEATHTHEICE_ATSTMORITZ.mp4` |
+| 24 | `24_THELIGHTHOUSE_KEEPERSSECOND_LOGBOOK.mp4` |
+| 25 | `25_AWEDDINGINTHE_HOUSETHATHATED_GUESTS.mp4` |
+| 26 | `26_EVERYWINDOWDARK_ONWIMPOLE_STREET.mp4` |
+| 27 | `27_THEISLANDTHAT_POSTEDITSOWN_LETTERS.mp4` |
+| 28 | `28_WHATTHEABBEY_BELLSRANGFOR.mp4` |
+| 29 | `29_ASUMMERATTHE_SEASIDEA_WINTERSCRIME.mp4` |
+| 30 | `30_THEQUARRYTHAT_SWALLOWEDA_VILLAGE.mp4` |
+| 31 | `31_MEETTHEREAL_DRBELL.mp4` |
+| 32 | `32_HOLMESINTHE_DOCK.mp4` |
+| 33 | `33_AGOLDTRAIN_ROBBEDEXCEPT_ITWASNT.mp4` |
+| 34 | `34_WHENTHEQUEENS_JEWELSWERE_ALMOSTSTOLEN.mp4` |
+| 35 | `35_SPANISH_PRISONER.mp4` |
+| 36 | `36_ANATOMYOFAREAL_VICTORIAN_POISONING.mp4` |
+| 37 | `37_ONEROOMONE_CANDLEONELIE.mp4` |
+| 38 | `38_THEGUESTWHO_ARRIVEDBEFORE_HISINVITATION.mp4` |
+| 39 | `39_AKNOCKAFTER_MIDNIGHT.mp4` |
+| 40 | `40_WHATHOLMES_DEDUCEDFROMA_WETUMBRELLA.mp4` |
+| 41 | `41_THETELEGRAMTHAT_ARRIVEDTOOLATE.mp4` |
+| 42 | `42_DINNERWITHA_MURDERER.mp4` |
+| 43 | `43_ONECIGARETTE_MISSINGFROM_THECASE.mp4` |
+| 44 | `44_WHYTHECLOCK_STRUCKTHIRTEEN.mp4` |
+| 45 | `45_MORIARTYS_APPRENTICE.mp4` |
+| 46 | `46_IRENEADLER_WRITESBACK.mp4` |
+| 47 | `47_TOLDBYTHEDOG_THEHOUNDS_OTHERMASTER.mp4` |
+| 48 | `48_THREEQUIETCASES_FORALONGNIGHT.mp4` |
+| 49 | `49_RAINONBAKER_STREET.mp4` |
+| 50 | `50_COZYCRIMESTHREE_SMALLMYSTERIES_FROMTHECOUNTRY.mp4` |

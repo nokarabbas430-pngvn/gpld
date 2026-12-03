@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/50943/50943-720.mp4
+library: Mixkit
+slug: white-thick-mist-continuously-flows-at-a-fast-pace
+category: fog
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

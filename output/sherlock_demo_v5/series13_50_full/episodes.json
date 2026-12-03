@@ -1,0 +1,895 @@
+[
+  {
+    "n": 13,
+    "audio": "13_heiress.mp3",
+    "cover": "hd_cover_13.jpg",
+    "bg_video": "mixkit_1164_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "AN HEIRESS, A",
+      "HANGMAN, AND A",
+      "MISSING WILL"
+    ],
+    "full_title": "An Heiress, a Hangman, and a Missing Will",
+    "grade": [
+      0.42,
+      0.89,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      92.0,
+      76.0,
+      63.6
+    ]
+  },
+  {
+    "n": 14,
+    "audio": "14_mycroft.mp3",
+    "cover": "hd_cover_14.jpg",
+    "bg_video": "mixkit_1610_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "MYCROFT'S",
+      "LAST REQUEST"
+    ],
+    "full_title": "Mycroft's Last Request",
+    "grade": [
+      0.44,
+      0.87,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      77.1,
+      63.9,
+      56.2
+    ]
+  },
+  {
+    "n": 15,
+    "audio": "15_notebook_case.mp3",
+    "cover": "hd_cover_15.jpg",
+    "bg_video": "mixkit_1704_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE CASE I NEVER",
+      "TOLD HOLMES",
+      "I'D SOLVED"
+    ],
+    "full_title": "From My Notebook: The Case I Never Told Holmes I'd Solved",
+    "grade": [
+      0.46,
+      0.89,
+      0.85,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      87.3,
+      71.1,
+      59.1
+    ]
+  },
+  {
+    "n": 16,
+    "audio": "16_surgeons_hands.mp3",
+    "cover": "hd_cover_16.jpg",
+    "bg_video": "mixkit_18052_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "A SURGEON'S",
+      "HANDS"
+    ],
+    "full_title": "A Surgeon's Hands: What I Saw at St. Bart's Before Baker Street",
+    "grade": [
+      0.48,
+      0.86,
+      0.82,
+      0.82
+    ],
+    "cover_mean_rgb": [
+      70.0,
+      53.3,
+      42.6
+    ]
+  },
+  {
+    "n": 17,
+    "audio": "17_tomorrow_news.mp3",
+    "cover": "hd_cover_17.jpg",
+    "bg_video": "mixkit_18308_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE PATIENT WHO",
+      "KNEW TOMORROW'S",
+      "NEWS"
+    ],
+    "full_title": "The Patient Who Knew Tomorrow's News",
+    "grade": [
+      0.5,
+      0.9,
+      0.86,
+      0.86
+    ],
+    "cover_mean_rgb": [
+      97.7,
+      81.1,
+      68.8
+    ]
+  },
+  {
+    "n": 18,
+    "audio": "18_dog_smell.mp3",
+    "cover": "hd_cover_18.jpg",
+    "bg_video": "mixkit_18312_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "WHAT THE DOG",
+      "REFUSED TO",
+      "SMELL"
+    ],
+    "full_title": "What the Dog Refused to Smell",
+    "grade": [
+      0.42,
+      0.88,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      81.1,
+      73.2,
+      64.0
+    ]
+  },
+  {
+    "n": 19,
+    "audio": "19_wifes_first.mp3",
+    "cover": "hd_cover_19.jpg",
+    "bg_video": "mixkit_1960_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "MY WIFE'S",
+      "FIRST CASE"
+    ],
+    "full_title": "My Wife's First Case",
+    "grade": [
+      0.44,
+      0.89,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      86.7,
+      66.6,
+      57.3
+    ]
+  },
+  {
+    "n": 20,
+    "audio": "20_three_funerals.mp3",
+    "cover": "hd_cover_20.jpg",
+    "bg_video": "mixkit_1963_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THREE FUNERALS",
+      "AND NO BODY"
+    ],
+    "full_title": "Three Funerals and No Body",
+    "grade": [
+      0.46,
+      0.85,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      62.6,
+      62.0,
+      59.5
+    ]
+  },
+  {
+    "n": 21,
+    "audio": "21_remembered_murder.mp3",
+    "cover": "hd_cover_21.jpg",
+    "bg_video": "mixkit_1965_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "HE REMEMBERED",
+      "BEING MURDERED"
+    ],
+    "full_title": "He Remembered Being Murdered",
+    "grade": [
+      0.48,
+      0.88,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      86.0,
+      65.5,
+      60.2
+    ]
+  },
+  {
+    "n": 22,
+    "audio": "22_locked_file.mp3",
+    "cover": "hd_cover_22.jpg",
+    "bg_video": "mixkit_1966_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "WHY I KEPT THIS",
+      "FILE LOCKED FOR",
+      "THIRTY YEARS"
+    ],
+    "full_title": "Why I Kept This File Locked for Thirty Years",
+    "grade": [
+      0.5,
+      0.91,
+      0.84,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      99.0,
+      66.1,
+      49.6
+    ]
+  },
+  {
+    "n": 23,
+    "audio": "23_st_moritz.mp3",
+    "cover": "hd_cover_23.jpg",
+    "bg_video": "mixkit_1967_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "BENEATH THE ICE",
+      "AT ST. MORITZ"
+    ],
+    "full_title": "Beneath the Ice at St. Moritz",
+    "grade": [
+      0.42,
+      0.88,
+      0.88,
+      0.91
+    ],
+    "cover_mean_rgb": [
+      82.1,
+      93.9,
+      104.5
+    ]
+  },
+  {
+    "n": 24,
+    "audio": "24_lighthouse.mp3",
+    "cover": "hd_cover_24.jpg",
+    "bg_video": "mixkit_1968_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE LIGHTHOUSE",
+      "KEEPER'S SECOND",
+      "LOGBOOK"
+    ],
+    "full_title": "The Lighthouse Keeper's Second Logbook",
+    "grade": [
+      0.44,
+      0.87,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      76.4,
+      65.6,
+      56.0
+    ]
+  },
+  {
+    "n": 25,
+    "audio": "25_wedding_manor.mp3",
+    "cover": "hd_cover_25.jpg",
+    "bg_video": "mixkit_22728_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "A WEDDING IN THE",
+      "HOUSE THAT HATED",
+      "GUESTS"
+    ],
+    "full_title": "A Wedding in the House That Hated Guests",
+    "grade": [
+      0.46,
+      0.89,
+      0.86,
+      0.86
+    ],
+    "cover_mean_rgb": [
+      92.3,
+      81.8,
+      67.4
+    ]
+  },
+  {
+    "n": 26,
+    "audio": "26_wimpole.mp3",
+    "cover": "hd_cover_26.jpg",
+    "bg_video": "mixkit_22729_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "EVERY WINDOW DARK",
+      "ON WIMPOLE",
+      "STREET"
+    ],
+    "full_title": "Every Window Dark on Wimpole Street",
+    "grade": [
+      0.48,
+      0.85,
+      0.83,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      65.0,
+      57.3,
+      47.8
+    ]
+  },
+  {
+    "n": 27,
+    "audio": "27_island_letters.mp3",
+    "cover": "hd_cover_27.jpg",
+    "bg_video": "mixkit_28341_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE ISLAND THAT",
+      "POSTED ITS OWN",
+      "LETTERS"
+    ],
+    "full_title": "The Island That Posted Its Own Letters",
+    "grade": [
+      0.5,
+      0.89,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      88.1,
+      76.3,
+      64.9
+    ]
+  },
+  {
+    "n": 28,
+    "audio": "28_abbey_bells.mp3",
+    "cover": "hd_cover_28.jpg",
+    "bg_video": "mixkit_28342_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "WHAT THE ABBEY",
+      "BELLS RANG FOR"
+    ],
+    "full_title": "What the Abbey Bells Rang For",
+    "grade": [
+      0.42,
+      0.89,
+      0.86,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      90.9,
+      76.8,
+      61.8
+    ]
+  },
+  {
+    "n": 29,
+    "audio": "29_seaside.mp3",
+    "cover": "hd_cover_29.jpg",
+    "bg_video": "mixkit_30605_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "A SUMMER AT THE",
+      "SEASIDE, A",
+      "WINTER'S CRIME"
+    ],
+    "full_title": "A Summer at the Seaside, A Winter's Crime",
+    "grade": [
+      0.44,
+      0.91,
+      0.88,
+      0.89
+    ],
+    "cover_mean_rgb": [
+      102.3,
+      95.6,
+      92.1
+    ]
+  },
+  {
+    "n": 30,
+    "audio": "30_quarry.mp3",
+    "cover": "hd_cover_30.jpg",
+    "bg_video": "mixkit_3460_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE QUARRY THAT",
+      "SWALLOWED A",
+      "VILLAGE"
+    ],
+    "full_title": "The Quarry That Swallowed a Village",
+    "grade": [
+      0.46,
+      0.86,
+      0.84,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      73.0,
+      68.8,
+      61.6
+    ]
+  },
+  {
+    "n": 31,
+    "audio": "31_dr_bell.mp3",
+    "cover": "hd_cover_31.jpg",
+    "bg_video": "mixkit_3463_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "MEET THE REAL",
+      "DR. BELL"
+    ],
+    "full_title": "Meet the Real Dr. Bell: The Edinburgh Surgeon Who Taught Holmes to See",
+    "grade": [
+      0.48,
+      0.89,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      87.2,
+      74.9,
+      65.3
+    ]
+  },
+  {
+    "n": 32,
+    "audio": "32_holmes_dock.mp3",
+    "cover": "hd_cover_32.jpg",
+    "bg_video": "mixkit_34841_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "HOLMES IN THE",
+      "DOCK"
+    ],
+    "full_title": "Holmes in the Dock: The Trial of the Century",
+    "grade": [
+      0.5,
+      0.86,
+      0.83,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      72.2,
+      56.7,
+      48.1
+    ]
+  },
+  {
+    "n": 33,
+    "audio": "33_gold_train.mp3",
+    "cover": "hd_cover_33.jpg",
+    "bg_video": "mixkit_35013_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "A GOLD TRAIN",
+      "ROBBED \u2014 EXCEPT",
+      "IT WASN'T"
+    ],
+    "full_title": "A Gold Train Robbed \u2014 Except It Wasn't",
+    "grade": [
+      0.42,
+      0.88,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      82.1,
+      68.4,
+      55.5
+    ]
+  },
+  {
+    "n": 34,
+    "audio": "34_queens_jewels.mp3",
+    "cover": "hd_cover_34.jpg",
+    "bg_video": "mixkit_39770_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "WHEN THE QUEEN'S",
+      "JEWELS WERE",
+      "ALMOST STOLEN"
+    ],
+    "full_title": "When the Queen's Jewels Were Almost Stolen",
+    "grade": [
+      0.44,
+      0.88,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      85.2,
+      64.3,
+      55.6
+    ]
+  },
+  {
+    "n": 35,
+    "audio": "35_spanish_prisoner.mp3",
+    "cover": "hd_cover_35.jpg",
+    "bg_video": "mixkit_40047_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "SPANISH",
+      "PRISONER"
+    ],
+    "full_title": "Spanish Prisoner: A Swindle Holmes Could Not Stop",
+    "grade": [
+      0.46,
+      0.9,
+      0.85,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      96.6,
+      72.1,
+      50.9
+    ]
+  },
+  {
+    "n": 36,
+    "audio": "36_poisoning.mp3",
+    "cover": "hd_cover_36.jpg",
+    "bg_video": "mixkit_4064_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "ANATOMY OF A REAL",
+      "VICTORIAN",
+      "POISONING"
+    ],
+    "full_title": "Anatomy of a Real Victorian Poisoning",
+    "grade": [
+      0.48,
+      0.9,
+      0.85,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      95.8,
+      76.5,
+      60.4
+    ]
+  },
+  {
+    "n": 37,
+    "audio": "37_one_room.mp3",
+    "cover": "hd_cover_37.jpg",
+    "bg_video": "mixkit_4331_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "ONE ROOM, ONE",
+      "CANDLE, ONE LIE"
+    ],
+    "full_title": "One Room, One Candle, One Lie",
+    "grade": [
+      0.5,
+      0.88,
+      0.84,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      82.2,
+      62.1,
+      48.7
+    ]
+  },
+  {
+    "n": 38,
+    "audio": "38_guest_early.mp3",
+    "cover": "hd_cover_38.jpg",
+    "bg_video": "mixkit_4332_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE GUEST WHO",
+      "ARRIVED BEFORE",
+      "HIS INVITATION"
+    ],
+    "full_title": "The Guest Who Arrived Before His Invitation",
+    "grade": [
+      0.42,
+      0.88,
+      0.84,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      83.5,
+      67.3,
+      53.6
+    ]
+  },
+  {
+    "n": 39,
+    "audio": "39_knock_midnight.mp3",
+    "cover": "hd_cover_39.jpg",
+    "bg_video": "mixkit_4422_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "A KNOCK AFTER",
+      "MIDNIGHT"
+    ],
+    "full_title": "A Knock After Midnight",
+    "grade": [
+      0.44,
+      0.85,
+      0.82,
+      0.82
+    ],
+    "cover_mean_rgb": [
+      64.5,
+      52.4,
+      44.4
+    ]
+  },
+  {
+    "n": 40,
+    "audio": "40_wet_umbrella.mp3",
+    "cover": "hd_cover_40.jpg",
+    "bg_video": "mixkit_45020_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "WHAT HOLMES",
+      "DEDUCED FROM A",
+      "WET UMBRELLA"
+    ],
+    "full_title": "What Holmes Deduced from a Wet Umbrella",
+    "grade": [
+      0.46,
+      0.87,
+      0.84,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      74.9,
+      67.0,
+      61.5
+    ]
+  },
+  {
+    "n": 41,
+    "audio": "41_telegram.mp3",
+    "cover": "hd_cover_41.jpg",
+    "bg_video": "mixkit_45298_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THE TELEGRAM THAT",
+      "ARRIVED TOO LATE"
+    ],
+    "full_title": "The Telegram That Arrived Too Late",
+    "grade": [
+      0.48,
+      0.89,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      92.0,
+      76.4,
+      62.4
+    ]
+  },
+  {
+    "n": 42,
+    "audio": "42_dinner_murderer.mp3",
+    "cover": "hd_cover_42.jpg",
+    "bg_video": "mixkit_45600_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "DINNER WITH A",
+      "MURDERER"
+    ],
+    "full_title": "Dinner with a Murderer",
+    "grade": [
+      0.5,
+      0.88,
+      0.84,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      81.8,
+      62.0,
+      51.1
+    ]
+  },
+  {
+    "n": 43,
+    "audio": "43_cigarette.mp3",
+    "cover": "hd_cover_43.jpg",
+    "bg_video": "mixkit_45676_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "ONE CIGARETTE",
+      "MISSING FROM",
+      "THE CASE"
+    ],
+    "full_title": "One Cigarette Missing from the Case",
+    "grade": [
+      0.42,
+      0.9,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      92.6,
+      76.2,
+      61.7
+    ]
+  },
+  {
+    "n": 44,
+    "audio": "44_clock_thirteen.mp3",
+    "cover": "hd_cover_44.jpg",
+    "bg_video": "mixkit_46119_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "WHY THE CLOCK",
+      "STRUCK THIRTEEN"
+    ],
+    "full_title": "Why the Clock Struck Thirteen",
+    "grade": [
+      0.44,
+      0.89,
+      0.84,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      91.3,
+      69.0,
+      49.8
+    ]
+  },
+  {
+    "n": 45,
+    "audio": "45_moriarty_apprentice.mp3",
+    "cover": "hd_cover_45.jpg",
+    "bg_video": "mixkit_47655_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "MORIARTY'S",
+      "APPRENTICE"
+    ],
+    "full_title": "Moriarty's Apprentice",
+    "grade": [
+      0.46,
+      0.88,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      84.7,
+      73.5,
+      65.3
+    ]
+  },
+  {
+    "n": 46,
+    "audio": "46_irene_adler.mp3",
+    "cover": "hd_cover_46.jpg",
+    "bg_video": "mixkit_48288_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "IRENE ADLER",
+      "WRITES BACK"
+    ],
+    "full_title": "Irene Adler Writes Back",
+    "grade": [
+      0.48,
+      0.89,
+      0.85,
+      0.85
+    ],
+    "cover_mean_rgb": [
+      87.1,
+      70.8,
+      63.0
+    ]
+  },
+  {
+    "n": 47,
+    "audio": "47_hounds_master.mp3",
+    "cover": "hd_cover_47.jpg",
+    "bg_video": "mixkit_50861_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "TOLD BY THE DOG:",
+      "THE HOUND'S",
+      "OTHER MASTER"
+    ],
+    "full_title": "Told by the Dog: The Hound's Other Master",
+    "grade": [
+      0.5,
+      0.88,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      80.5,
+      66.1,
+      55.4
+    ]
+  },
+  {
+    "n": 48,
+    "audio": "48_three_quiet.mp3",
+    "cover": "hd_cover_48.jpg",
+    "bg_video": "mixkit_50936_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "THREE QUIET CASES",
+      "FOR A LONG NIGHT"
+    ],
+    "full_title": "Three Quiet Cases for a Long Night",
+    "grade": [
+      0.42,
+      0.88,
+      0.84,
+      0.84
+    ],
+    "cover_mean_rgb": [
+      85.5,
+      68.5,
+      55.2
+    ]
+  },
+  {
+    "n": 49,
+    "audio": "49_rain_baker.mp3",
+    "cover": "hd_cover_49.jpg",
+    "bg_video": "mixkit_50942_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "RAIN ON BAKER",
+      "STREET"
+    ],
+    "full_title": "Rain on Baker Street: Three Mysteries to Fall Asleep To",
+    "grade": [
+      0.44,
+      0.86,
+      0.83,
+      0.83
+    ],
+    "cover_mean_rgb": [
+      69.8,
+      57.4,
+      49.2
+    ]
+  },
+  {
+    "n": 50,
+    "audio": "50_cozy_crimes.mp3",
+    "cover": "hd_cover_50.jpg",
+    "bg_video": "mixkit_50943_loop.mp4",
+    "series": "MYSTERY AUDIOBOOK",
+    "title": [
+      "COZY CRIMES: THREE",
+      "SMALL MYSTERIES",
+      "FROM THE COUNTRY"
+    ],
+    "full_title": "Cozy Crimes: Three Small Mysteries from the Country",
+    "grade": [
+      0.46,
+      0.91,
+      0.87,
+      0.86
+    ],
+    "cover_mean_rgb": [
+      105.1,
+      90.6,
+      71.9
+    ]
+  }
+]

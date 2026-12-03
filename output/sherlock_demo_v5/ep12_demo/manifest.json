@@ -1,0 +1,15 @@
+{
+  "n": 12,
+  "title": "WHEN THE THAMES GAVE BACK ITS DEAD",
+  "audio_title": "When the Thames Gave Back Its Dead",
+  "bg_video": "/workspace/output/sherlock_demo_v5/stock/bg_mixkit_night_fog_9678.mp4",
+  "bg_source": "https://assets.mixkit.co/videos/9678/9678-720.mp4",
+  "bg_note": "Mixkit 9678 night fog city highway \u2014 looping stock video (fog + light flares), Mixkit License, not a still",
+  "blur": "gblur sigma=16 on live BG video + cold Thames color grade",
+  "layers": "BG video (blurred) \u2192 fixed cover/title \u2192 smoke \u2192 audio bars",
+  "demo": "/workspace/output/sherlock_demo_v5/ep12_demo/ep12_demo_1min_bgvideo.mp4",
+  "size": 12111979,
+  "duration": 60,
+  "artifact": "/opt/cursor/artifacts/ep12_demo_1min_bgvideo.mp4",
+  "frame": "/opt/cursor/artifacts/ep12_demo_frame.jpg"
+}

@@ -1,0 +1,24 @@
+
+# huge episode renders
+output/sherlock_demo_v5/series10_full/full/
+output/sherlock_demo_v5/demo_ep01_full/01_full_jack_ripper_notebook.mp4
+output/sherlock_demo_v5/demo_ep01_full/01_full_part_*
+
+# large local media (download on demand)
+output/sherlock_demo_v5/audio/*.mp3
+output/sherlock_demo_v5/stock/smoke.mp4
+output/sherlock_demo_v5/stock/bg.mp4
+output/sherlock_demo_v5/stock/bg_mixkit_night_fog_9678.mp4
+output/sherlock_demo_v5/stock/candidates/
+output/sherlock_demo_v5/series13_50_full/full/
+output/sherlock_demo_v5/audio/1[3-9]_*.mp3
+output/sherlock_demo_v5/audio/[2-5][0-9]_*.mp3
+output/sherlock_demo_v5/stock/bg_loops_src/
+output/sherlock_demo_v5/series01_50_full/gofile_upload/
+output/sherlock_demo_v5/series01_50_full/gofile_state.json
+output/sherlock_demo_v5/series01_50_full/*.log
+output/sherlock_demo_v5/series01_50_full/full/
+output/sherlock_demo_v5/series13_50_full/gofile_upload/
+output/sherlock_demo_v5/series13_50_full/gofile_state.json
+output/sherlock_demo_v5/series13_50_full/*.log
+output/sherlock_demo_v5/series13_50_full/masters/bgstill_*.jpg

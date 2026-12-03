@@ -1,0 +1,11 @@
+Typography identical on all covers. Differences:
+1. FIXED TYPO | art=noface_01_notebook_alley.jpg | palette=teal | sub=HOLMES INVESTIGATES
+2. FIXED TYPO | art=noface_02_closed_journal.jpg | palette=burgundy | sub=A SHERLOCK HOLMES CASE
+3. FIXED TYPO | art=noface_03_map_clues.jpg | palette=navy | sub=THE VICTORIAN MURDER MYSTERY
+4. FIXED TYPO | art=noface_04_newspaper_desk.jpg | palette=sepia | sub=WHAT HOLMES SAW IN WHITECHAPEL
+5. FIXED TYPO | art=noface_05_lamp_empty_street.jpg | palette=charcoal | sub=HOLMES INVESTIGATES
+6. FIXED TYPO | art=noface_06_gloves_notebook.jpg | palette=amber | sub=A SHERLOCK HOLMES CASE
+7. FIXED TYPO | art=noface_07_apothecary_book.jpg | palette=forest | sub=THE VICTORIAN MURDER MYSTERY
+8. FIXED TYPO | art=noface_08_rain_pages.jpg | palette=slate | sub=WHAT HOLMES SAW IN WHITECHAPEL
+9. FIXED TYPO | art=noface_09_magnifier_clues.jpg | palette=copper | sub=HOLMES INVESTIGATES
+10. FIXED TYPO | art=noface_10_fog_doorway.jpg | palette=parchment | sub=A SHERLOCK HOLMES CASE

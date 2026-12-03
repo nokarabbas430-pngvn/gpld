@@ -1,0 +1,10 @@
+1. BBC left: Anton 118–148pt stack, script 92, CRIME pill, bottom bar FULL+credit
+2. BBC center NONE-style: Anton last-word 150pt, script 96, purple CRIME pill
+3. BBC right Links-style: ArchivoBlack 90–122pt right, red CRIME, series yellow
+4. BBC ABC-style: 2-line Anton (78/130), Allura script, purple CRIME
+5. BBC Endless-style: RIPPER'S/NOTEBOOK Anton 120/150, JACK THE yellow micro
+6. BBC Peril-style: JACK 160pt hero word + smaller rest, orange bottom FULL
+7. BBC Sparkling-style: Bebas 110–130 left stack, centered script, credit bar
+8. BBC banner: Anton 86/130 center, FULL 40pt on deep bar, orange rule
+9. BBC mid+badge: Oswald 100–130 center, Playfair gold author, 1888 badge
+10. BBC L/R split: left script+1888, right Anton 100–134, center FULL bar

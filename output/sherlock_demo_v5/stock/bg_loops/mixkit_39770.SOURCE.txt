@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/39770/39770-720.mp4
+library: Mixkit
+slug: view-of-the-night-sky-filled-with-stars
+category: space
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

@@ -1,0 +1,213 @@
+{
+  "channel": "Nile Files",
+  "handle": "@nilefilesmystery",
+  "analyzed_at": "2026-03-03",
+  "video_count": 7,
+  "sources": {
+    "index": "/tmp/yt_analysis/nilefilesmystery_ids.json",
+    "thumbs_dir": "/tmp/yt_analysis/thumbs_all/nilefilesmystery",
+    "grid": "/tmp/yt_analysis/thumbs_all/nilefilesmystery_GRID.jpg"
+  },
+  "videos": [
+    {
+      "id": "tBxt6_NtfiU",
+      "title": "Harry Nile: Dead Ringers, Doomsday & Hidden Clues | Radio Mystery | Four Classic Noir Cases",
+      "thumb_file": "tBxt6_NtfiU.jpg",
+      "layout": "Left ~35% typography stack on dark field; right ~65% layered noir interior. Foreground femme fatale (back/over-shoulder), midground ornate oval mirror with Harry Nile reflection + desk clutter, background doorway with prone body and venetian-blind light.",
+      "brand_text_visible": ["HARRY NILE", "RADIO MYSTERY"],
+      "title_text_on_thumb": "HARRY NILE / THE CASE OF / THE DEAD RINGER / RADIO MYSTERY",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Femme fatale, dark wavy hair, red lipstick, black lace lingerie / draped robe, looking back over shoulder",
+        "Harry Nile reflection in oval mirror: fedora + trench coat, stern expression",
+        "Victim: suited man face-down in doorway with blood pool",
+        "Framed B&W portrait of a suited man on desk"
+      ],
+      "props_motifs": [
+        "Ornate dark-wood oval vanity/mirror",
+        "Desk with whiskey glass, framed photo, handgun",
+        "Red lampshade glow",
+        "Venetian blinds / noir shadow stripes",
+        "Dead body in doorway (crime hook)"
+      ],
+      "color_palette": ["deep black", "charcoal", "dark teal/green", "pale skin highlights", "bright red (title + lamp)", "cream/white secondary text"],
+      "typography": "Bold condensed all-caps sans-serif stack; HARRY NILE cream/white; THE DEAD RINGER oversized bright red with subtle drop shadow; RADIO MYSTERY small white bottom-left.",
+      "style_family": "Film-noir / pulp digital illustration (chiaroscuro, 1940s detective)",
+      "quality_notes": "High-res, sharp, strong left-text / right-scene split. Red title pops hard. Body + lingerie add intrigue; slightly busier than simpler thumbs but text remains readable."
+    },
+    {
+      "id": "2RNkwFKFcpc",
+      "title": "Harry Nile: The Big Kiss Off | Radio Mystery | Betrayal Comes Without Warning",
+      "thumb_file": "2RNkwFKFcpc.jpg",
+      "layout": "Left third solid black text column; center large detective portrait against rainy alley perspective; right collage panel (kiss couple, ribbon mic + ON AIR, newspaper + chalk outline + evidence markers).",
+      "brand_text_visible": ["HARRY NILE", "RADIO MYSTERY"],
+      "title_text_on_thumb": "HARRY NILE: THE BIG KISS OFF / RADIO MYSTERY",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Central Harry Nile: fedora, trench coat, sharp profile looking right",
+        "Couple kissing (upper right) — romantic betrayal motif",
+        "Silhouetted figure walking away in rainy alley",
+        "Woman's face on newspaper photo"
+      ],
+      "props_motifs": [
+        "Vintage ribbon broadcast microphone",
+        "Glowing red ON AIR box",
+        "Neon HOTEL sign",
+        "Rainy alley + vintage car",
+        "Daily Herald newspaper 'SOCIALITE FOUND DEAD'",
+        "Chalk body outline + evidence markers (1, 3)"
+      ],
+      "color_palette": ["black", "charcoal", "deep brown", "cream title", "red accents (RADIO MYSTERY, neon, ON AIR, dress)"],
+      "typography": "Heavy all-caps cream sans for main title stack; RADIO MYSTERY smaller bold red caps under title.",
+      "style_family": "Retro noir / pulp collage illustration",
+      "quality_notes": "Very polished multi-panel storytelling thumb. Dense but hierarchy holds: detective face + title dominate. Strong radio + crime motif pairing."
+    },
+    {
+      "id": "SFNs2oBeFCw",
+      "title": "Harry Nile: Paid in Full | Radio Mystery | A Debt Comes with a Deadly Price",
+      "thumb_file": "SFNs2oBeFCw.jpg",
+      "layout": "Left text stack; foreground desk with cash/gun/docs; center woman detective/femme fatale holding revolver + cash bag; rainy night street + neon + silhouette in doorway behind.",
+      "brand_text_visible": ["HARRY NILE", "RADIO MYSTERY"],
+      "title_text_on_thumb": "HARRY NILE / PAID IN FULL / RADIO MYSTERY",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Primary: woman in grey fedora, belted trench, black gloves — revolver up, cash bag in other hand",
+        "Background silhouette: man in fedora/coat in doorway"
+      ],
+      "props_motifs": [
+        "Revolver (held) + second revolver on desk",
+        "Stacks of $100 bills + paper bag of cash",
+        "Cigarette in ashtray",
+        "CONFIDENTIAL folder",
+        "Document stamped PAID IN FULL (red ink)",
+        "Rainy street, vintage car, streetlamp, red neon cocktail-girl sign"
+      ],
+      "color_palette": ["deep black", "charcoal", "dark brown", "cream text", "warm yellow headlight glow", "red stamp/neon", "muted green currency"],
+      "typography": "Bold condensed cream all-caps; PAID IN FULL largest; HARRY NILE above; RADIO MYSTERY smaller bottom of stack.",
+      "style_family": "Cinematic hardboiled film-noir digital painting",
+      "quality_notes": "Excellent depth (desk → figure → street). Cash + stamp reinforce title. One of the strongest commercial/hook thumbs in the set."
+    },
+    {
+      "id": "hjNeYeZYoCY",
+      "title": "Harry Nile: The Funeral of Fast Buck Feldman | Radio Mystery | A Funeral Hides a Dangerous Secret",
+      "thumb_file": "hjNeYeZYoCY.jpg",
+      "layout": "Left stacked cream title; mid-left foreground Harry Nile in rain; mid/right rainy cemetery funeral (casket, mourner woman, umbrellas, gates); distant night city skyline.",
+      "brand_text_visible": ["HARRY NILE"],
+      "title_text_on_thumb": "HARRY NILE / THE FUNERAL OF FAST BUCK FELDMAN",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Foreground Harry Nile: tan trench, dark fedora, wet, watchful gaze right",
+        "Woman mourner in black dress/gloves, red lipstick, looking toward camera",
+        "Background male mourners with black umbrellas / fedoras"
+      ],
+      "props_motifs": [
+        "Wooden casket with white flower spray on lowering frame",
+        "Wrought-iron cemetery gates / stone pillars",
+        "Headstone (lower right)",
+        "Vintage 1940s car",
+        "Heavy rain streaks",
+        "Distant neon speck on skyline"
+      ],
+      "color_palette": ["deep blue", "black", "charcoal", "tan trench", "cream text", "tiny red neon distant"],
+      "typography": "Heavy cream all-caps sans with slight 3D/extrusion; HARRY NILE oversized; episode title smaller but still bold under it. No RADIO MYSTERY chip on this frame.",
+      "style_family": "Somber hardboiled noir digital illustration",
+      "quality_notes": "Strong atmospheric depth and rain. Brand stack still clear. Slight brand variance: missing RADIO MYSTERY line vs most siblings."
+    },
+    {
+      "id": "kQaii0xQjnY",
+      "title": "Harry Nile: War Comes to Harry Nile | Chapters 1–4 | D-Day, Espionage & Hidden Secrets",
+      "thumb_file": "kQaii0xQjnY.jpg",
+      "layout": "Left typography column; center-right Harry Nile at desk with war-intel folder; window behind opens to Blitz London (searchlights, bombers, landmark silhouette); soldier silhouette far right.",
+      "brand_text_visible": ["HARRY NILE"],
+      "title_text_on_thumb": "HARRY NILE / WAR COMES TO HARRY NILE / CHAPTERS 1 TO 4",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Harry Nile: fedora, light trench over suit/tie, stern, holding folder",
+        "Silhouette soldier with helmet + rifle on balcony/rooftop"
+      ],
+      "props_motifs": [
+        "Folder: CONFIDENTIAL WAR INTELLIGENCE",
+        "Green banker's lamp",
+        "Vintage rotary telephone",
+        "Inkwell",
+        "Newspaper: ENEMY BOMBERS CROSS THE CHANNEL (+ map)",
+        "Searchlights, bomber aircraft, wartime city (St. Paul's / bridge motifs)"
+      ],
+      "color_palette": ["navy/black night", "cream text", "tan trench/folder", "muted green lamp", "sepia/desaturated wartime accents"],
+      "typography": "Bold cream sans; episode title slightly weathered/distressed; CHAPTERS 1 TO 4 smaller clean caps. No RADIO MYSTERY line.",
+      "style_family": "WWII historical noir / pulp digital illustration",
+      "quality_notes": "Period-clear props sell wartime arc. High detail; still matches left-text / right-scene system. Branding slightly different (chapters badge instead of RADIO MYSTERY)."
+    },
+    {
+      "id": "20vZO5ynkdU",
+      "title": "Harry Nile: Secrets, False Gold & Dangerous Evidence | Radio Mystery | Four Classic Noir Cases",
+      "thumb_file": "20vZO5ynkdU.jpg",
+      "layout": "Left black text column with title + tagline; right scene: Harry + woman over open treasure chest; silhouette gunman in doorway; rainy window with blue HOTEL neon.",
+      "brand_text_visible": ["HARRY NILE", "RADIO MYSTERY"],
+      "title_text_on_thumb": "HARRY NILE: / FOOL'S GOLD / RADIO MYSTERY / A FALSE FORTUNE LEADS TO REAL DANGER",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Foreground Harry Nile: tan fedora + trench, alert look left",
+        "Woman with 1940s wavy hair, dark off-shoulder dress, worried, behind his shoulder",
+        "Silhouetted hat-wearing gunman in doorway aiming forward"
+      ],
+      "props_motifs": [
+        "Open chest of gold coins + necklace with large green gem",
+        "Black revolver on desk",
+        "Note: CONFIDENTIAL DO NOT TRUST ANYONE",
+        "Rainy city window + blue neon HOTEL"
+      ],
+      "color_palette": ["deep black/blue shadows", "tan/brown clothing", "bright reflective gold", "cream text", "green gem accent"],
+      "typography": "Clean bold condensed cream sans; FOOL'S GOLD largest; HARRY NILE and RADIO MYSTERY flanking; small cream tagline at bottom of text stack.",
+      "style_family": "Pulp noir illustration / heist-mystery",
+      "quality_notes": "Gold lighting is a strong hook. Extra tagline line unique in set but still readable. Matches series grid system tightly."
+    },
+    {
+      "id": "Z-cP8aX_PtY",
+      "title": "Harry Nile: Dead Air | Radio Mystery | Silence, Secrets & Double Trouble",
+      "thumb_file": "Z-cP8aX_PtY.jpg",
+      "layout": "Left solid black text bar; right radio-studio portrait — man with headphones adjusting earcup, vintage mic + red ON AIR, mug/cigarette, Seattle Space Needle through night window.",
+      "brand_text_visible": ["HARRY NILE", "RADIO MYSTERY"],
+      "title_text_on_thumb": "HARRY NILE: / DEAD AIR / RADIO MYSTERY",
+      "BBC_logo_or_chip": false,
+      "people": [
+        "Single male lead (suit/tie, dark teal-grey), headphones on, hand to earcup, serious/concerned expression — radio-booth framing rather than classic fedora portrait"
+      ],
+      "props_motifs": [
+        "Vintage silver condenser/ribbon mic",
+        "Glowing red ON AIR sign on stand",
+        "Mug with lit cigarette + smoke",
+        "Papers on desk",
+        "Seattle Space Needle skyline through window (series locale cue)"
+      ],
+      "color_palette": ["solid black text field", "deep teal/olive shadows", "cream text", "punchy red ON AIR", "beige highlights"],
+      "typography": "Bold all-caps cream sans stack; DEAD AIR very large; HARRY NILE and RADIO MYSTERY medium flanking.",
+      "style_family": "Mid-century radio-studio noir / graphic-novel flat lighting (slightly flatter than other thumbs)",
+      "quality_notes": "Cleanest single-subject composition. Strong literal 'radio mystery' branding via mic/ON AIR. Slightly different illustration finish (more cell-shaded) but layout/type match series."
+    }
+  ],
+  "cluster_summary": {
+    "overall": "Cohesive Harry Nile radio-noir brand. Every thumb uses a left typography column + right cinematic/pulp illustration. Series identity is the character name HARRY NILE (not the channel name Nile Files). Zero BBC logos/chips. Mood is 1940s–50s hardboiled: rain, night, neon, fedoras, femme fatales, guns, crime props, and radio hardware.",
+    "visual_system": "Film-noir / pulp digital illustration with chiaroscuro lighting, night rain/city backdrops, cream condensed sans titles, occasional red accent for emphasis or RADIO MYSTERY / ON AIR / neon.",
+    "channel_vs_series_brand": "Channel handle @nilefilesmystery / Nile Files never appears on thumbs; HARRY NILE + (usually) RADIO MYSTERY carry brand recognition."
+  },
+  "pattern_rules": [
+    "Layout rule: left ~30–40% reserved for stacked all-caps title text on black/near-black; right ~60–70% narrative illustration.",
+    "Series lockup: HARRY NILE appears on all 7 thumbs, almost always top of the text stack.",
+    "Genre lockup: RADIO MYSTERY appears on 5/7 (missing on Funeral and War Comes).",
+    "BBC rule: no BBC logo, chip, watermark, or network badge on any thumb.",
+    "Hero figure: male detective in fedora + trench in 5/7; femme-fatale-as-hero in Paid in Full; radio-booth lead without fedora in Dead Air.",
+    "Supporting cast: femme fatale / mourner / kiss couple common; silhouetted threat figures recur in doorways/alleys.",
+    "Motif bank: rain, neon HOTEL/city signs, revolvers, cash/gold, CONFIDENTIAL papers, vintage mics + ON AIR, newspapers, chalk outlines/evidence.",
+    "Palette rule: low-key dark base (black/charcoal/navy/teal) + cream type; red used sparingly as accent (titles, neon, ON AIR, lipstick, stamps).",
+    "Type rule: heavy condensed all-caps sans; episode title is the largest word group; cream default, red for rare emphasis (Dead Ringer).",
+    "Style rule: modern digital/AI-polished pulp-noir painting; Dead Air slightly flatter/graphic vs the rest.",
+    "Hook rule: props literalize the episode title (kiss + chalk outline, cash stamp, funeral casket, war intel folder, gold chest, ON AIR / dead air studio)."
+  ],
+  "consistency_score": {
+    "score": 9.2,
+    "scale": 10,
+    "rationale": "Extremely tight layout, type family, and noir palette across all seven. Minor variances only: missing RADIO MYSTERY on 2 thumbs, one red-title exception (Dead Ringer), one WWII motif set, and Dead Air's flatter studio style / non-fedora lead. Still reads as one brand at channel-grid scale."
+  },
+  "grid_observation": "GRID.jpg (01–07) confirms uniform left-text / right-art columns, cream HARRY NILE lockups, shared noir lighting, and immediately recognizable series shelf presence with no network badges."
+}

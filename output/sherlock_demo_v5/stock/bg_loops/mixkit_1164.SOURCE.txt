@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/1164/1164-720.mp4
+library: Mixkit
+slug: waves-in-the-water
+category: water
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop
