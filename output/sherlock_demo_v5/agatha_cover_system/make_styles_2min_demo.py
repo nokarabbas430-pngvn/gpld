@@ -82,7 +82,6 @@ def build_ui() -> Path:
 
     text_cx = 780 + (W - 780) // 2
     white = (255, 255, 255, 255)
-    cream = (245, 235, 210, 255)
     gold = (212, 175, 110, 255)
 
     f_series = F(SERIES_F, 28)
@@ -91,20 +90,22 @@ def build_ui() -> Path:
     f_sub = F(SERIES_F, 22)
 
     line_h = int(96 * 1.06)
+    # Keep text stack higher so bottom zone is free for audio bars (no overlap)
     total_h = 36 + 64 + len(TITLE_LINES) * line_h + 36 + 24 + 90 + 40
-    y = (H - total_h) // 2
+    y = max(90, (H - total_h) // 2 - 70)
 
-    ink_center(d, text_cx, y, SERIES, f_series, gold, 2)
+    # All right-column copy in pure white (gold divider only)
+    ink_center(d, text_cx, y, SERIES, f_series, white, 2)
     y += 64
     for line in TITLE_LINES:
-        ink_center(d, text_cx, y, line, f_title, cream, 5)
+        ink_center(d, text_cx, y, line, f_title, white, 5)
         y += line_h
     y += 28
     d.rectangle([text_cx - 120, y, text_cx + 120, y + 2], fill=(212, 175, 110, 200))
     y += 26
     ink_center(d, text_cx, y, BRAND, f_brand, white, 4)
     y += 92
-    ink_center(d, text_cx, y, "A BBC RADIO 4 FULL-CAST DRAMATISATION", f_sub, (220, 220, 220, 230), 2)
+    ink_center(d, text_cx, y, "A BBC RADIO 4 FULL-CAST DRAMATISATION", f_sub, white, 2)
 
     ui_path = OUT / "ui_overlay.png"
     ui.save(ui_path)
@@ -135,7 +136,8 @@ def make_demo(ui_path: Path) -> Path:
     art_demo = ART / "01_mysterious_affair_at_styles_demo_2min.mp4"
     dark, r, g, b = GRADE
 
-    # Live fog BG + fixed cover/title + light smoke + audio bars
+    # Live fog BG → light smoke → FIXED cover/title on top (keeps white text clean)
+    # → audio bars only in clear bottom zone (no text overlap)
     fc = (
         f"[0:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
         f"crop={VW}:{VH},fps={FPS},"
@@ -143,18 +145,18 @@ def make_demo(ui_path: Path) -> Path:
         f"eq=brightness=-0.16:contrast=1.12:saturation=0.62,"
         f"colorbalance=rs={r-1:.2f}:gs={g-1:.2f}:bs={b-1:.2f},"
         f"format=rgba[bg];"
-        f"[1:v]scale={VW}:{VH},format=rgba[ui];"
-        f"[bg][ui]overlay=0:0:format=auto[plated];"
         f"[2:v]scale={VW}:{VH}:force_original_aspect_ratio=increase,"
-        f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.22[sm];"
-        f"[plated][sm]overlay=0:0:format=auto[base];"
+        f"crop={VW}:{VH},fps={FPS},format=rgba,colorchannelmixer=aa=0.18[sm];"
+        f"[bg][sm]overlay=0:0:format=auto[atmos];"
+        f"[1:v]scale={VW}:{VH},format=rgba[ui];"
+        f"[atmos][ui]overlay=0:0:format=auto[base];"
         f"[3:a]aformat=channel_layouts=mono,volume=6,asplit=2[a1][a2];"
-        f"[a1]showfreqs=s=420x28:mode=bar:ascale=log:fscale=lin:"
+        f"[a1]showfreqs=s=380x22:mode=bar:ascale=log:fscale=lin:"
         f"win_size=2048:overlap=0.7:averaging=2:colors=0xD4AF6E[top];"
-        f"[a2]showfreqs=s=420x28:mode=bar:ascale=log:fscale=lin:"
+        f"[a2]showfreqs=s=380x22:mode=bar:ascale=log:fscale=lin:"
         f"win_size=2048:overlap=0.7:averaging=2:colors=0xD4AF6E,vflip[bot];"
-        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.92[viz];"
-        f"[base][viz]overlay=990:640:format=auto,format=yuv420p[v]"
+        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.88[viz];"
+        f"[base][viz]overlay=1160:990:format=auto,format=yuv420p[v]"
     )
 
     subprocess.check_call(
