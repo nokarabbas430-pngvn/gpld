@@ -103,37 +103,61 @@ def build_one(ep: dict) -> Path | None:
     canvas.alpha_composite(shadow, (SQ_X - 8, SQ_Y + 10))
     canvas.alpha_composite(cover, (SQ_X, SQ_Y))
 
-    # Side text column (right of cover), vertically centered in the frame.
-    TEXT_X = SQ_X + SQ + 56  # ~908
-    TEXT_W = W - TEXT_X - 48
+    # Side text column (right of cover) — SS mechanism scale from
+    # listening-card/scripts/build_all_overlays.py + christie_catalog "right"
+    # (e.g. MURDER ON=165, THE LINKS=185, THE MYSTERIOUS=145, STYLES=185;
+    #  Great Vibes script=88; BBC blocks=42). Prior side sizes were too small
+    # (script 64 / title 88-62 / foot 28 / BBC 30).
+    TEXT_X = SQ_X + SQ + 48  # ~900
+    TEXT_W = W - TEXT_X - 40
     TEXT_CX = TEXT_X + TEXT_W / 2
 
     lines = ep.get("title_lines") or [ep["title"].upper()]
     label = (ep.get("detective") or "FULL AUDIO").strip()
 
-    # Measure block height, then place so the block is vertically centered.
-    script_font = ImageFont.truetype(str(SCRIPT), 64)
-    foot_font = ImageFont.truetype(str(BEBAS), 28)
-    title_fonts = []
-    for line in lines:
-        size = 88 if len(line) <= 14 else (74 if len(line) <= 20 else 62)
-        title_fonts.append(ImageFont.truetype(str(BEBAS), size))
+    def side_title_size(line: str) -> int:
+        n = len(line)
+        if n <= 6:
+            return 185
+        if n <= 10:
+            return 165
+        if n <= 14:
+            return 145
+        if n <= 18:
+            return 125
+        return 110
 
-    bbc_h = 30
-    gap_after_bbc = 18
+    def side_stroke(size: int) -> int:
+        if size >= 180:
+            return 12
+        if size >= 150:
+            return 11
+        if size >= 130:
+            return 10
+        return 9
+
+    script_font = ImageFont.truetype(str(SCRIPT), 88)  # was 64; SS side script
+    foot_font = ImageFont.truetype(str(BEBAS), 42)  # was 28
+    title_sizes = [side_title_size(line) for line in lines]
+    title_fonts = [ImageFont.truetype(str(BEBAS), s) for s in title_sizes]
+
+    bbc_block = 42  # was 30
+    bbc_gap = 5
+    bbc_h = bbc_block
+    gap_after_bbc = 22
     script_h = script_font.getbbox("Agatha Christie")[3] - script_font.getbbox("Agatha Christie")[1]
-    gap_after_script = 28
+    gap_after_script = 36
     title_block_h = 0
     for line, font in zip(lines, title_fonts):
         bb = font.getbbox(line)
-        title_block_h += (bb[3] - bb[1]) + 10
-    gap_before_foot = 36
+        title_block_h += (bb[3] - bb[1]) + 34  # SS uses +34 between metallic lines
+    gap_before_foot = 40
     foot_h = foot_font.getbbox(label)[3] - foot_font.getbbox(label)[1]
     block_h = bbc_h + gap_after_bbc + script_h + gap_after_script + title_block_h + gap_before_foot + foot_h
-    y = int((H - block_h) / 2)
+    y = max(40, int((H - block_h) / 2))
 
-    bbc_total = 3 * 30 + 2 * 4
-    draw_bbc(canvas, int(TEXT_CX - bbc_total / 2), y)
+    bbc_total = 3 * bbc_block + 2 * bbc_gap
+    draw_bbc(canvas, int(TEXT_CX - bbc_total / 2), y, block=bbc_block, gap=bbc_gap, font_size=22)
     y += bbc_h + gap_after_bbc
 
     cd = ImageDraw.Draw(canvas)
@@ -147,16 +171,18 @@ def build_one(ep: dict) -> Path | None:
     )
     y += script_h + gap_after_script
 
-    for line, font in zip(lines, title_fonts):
-        y = metallic(canvas, line, font, TEXT_CX, y, stroke_w=3) + 8
+    for line, font, size in zip(lines, title_fonts, title_sizes):
+        y = metallic(canvas, line, font, TEXT_CX, y, stroke_w=side_stroke(size)) + 34
 
-    y += gap_before_foot - 8
+    y += max(0, gap_before_foot - 34)
     cd = ImageDraw.Draw(canvas)
     cd.text(
         (TEXT_X + cx(TEXT_W, label, foot_font), y),
         label,
         font=foot_font,
         fill=(255, 255, 255, 230),
+        stroke_width=2,
+        stroke_fill=(0, 0, 0, 180),
     )
 
     OUT.mkdir(parents=True, exist_ok=True)
