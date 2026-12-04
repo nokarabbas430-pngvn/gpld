@@ -34,13 +34,13 @@ ART = Path("/opt/cursor/artifacts")
 for d in (FULL, UI, LOOPS, LOGS, FRAMES, ART):
     d.mkdir(parents=True, exist_ok=True)
 
-# Deliverable size target: 1280x720 (YouTube-ready). UI authored at 1920 then scaled.
+# Full videos MUST be 1920x1080 (user-locked). Compress with CRF, never downscale to 720.
 W, H = 1920, 1080
-VW, VH = 1280, 720
-FPS = 18
+VW, VH = 1920, 1080
+FPS = 20
 LOOP_SECS = 12
 ATEMPO = 0.97
-CRF = 28
+CRF = 24
 
 GV = str(FONT / "GreatVibes-Regular.ttf")
 TITLE_F = str(FONT / "Anton-Regular.ttf")
@@ -220,16 +220,19 @@ def encode_one(ep: dict, force: bool = False) -> dict:
     src_dur = audio_duration(audio)
     out_dur = src_dur / ATEMPO
 
-    # Stage B: scale plate to 720p + atempo audio + retro spectrum
-    viz_x = int(1070 * VW / W)
-    viz_y = int(950 * VH / H)
+    # Stage B: 1080p + atempo + Retro Audio Spectrum (mirrored EQ bars)
+    # Gold mirrored frequency bars below text — same family as approved demo bars
+    # (NOT the jagged white oscilloscope line the user rejected)
+    viz_x, viz_y = 1040, 960
     fc = (
         f"[0:v]scale={VW}:{VH},fps={FPS},format=rgba[base];"
         f"[1:a]atempo={ATEMPO},asplit=2[aout][aspec];"
-        f"[aspec]aformat=channel_layouts=mono,volume=9,"
-        f"showfreqs=s=380x60:mode=line:ascale=log:fscale=log:"
-        f"win_size=2048:overlap=0.85:averaging=1:colors=0xFFFFFF,"
-        f"format=rgba,colorchannelmixer=aa=0.95[viz];"
+        f"[aspec]aformat=channel_layouts=mono,volume=10,asplit=2[a1][a2];"
+        f"[a1]showfreqs=s=560x42:mode=bar:ascale=log:fscale=lin:"
+        f"win_size=2048:overlap=0.7:averaging=2:colors=0xD4AF6E[top];"
+        f"[a2]showfreqs=s=560x42:mode=bar:ascale=log:fscale=lin:"
+        f"win_size=2048:overlap=0.7:averaging=2:colors=0xD4AF6E,vflip[bot];"
+        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.95[viz];"
         f"[base][viz]overlay={viz_x}:{viz_y}:format=auto,format=yuv420p[v]"
     )
     cmd = [
@@ -240,7 +243,7 @@ def encode_one(ep: dict, force: bool = False) -> dict:
         "-map", "[v]", "-map", "[aout]",
         "-t", f"{out_dur:.3f}",
         "-c:v", "libx264", "-preset", "veryfast", "-crf", str(CRF),
-        "-c:a", "aac", "-b:a", "128k",
+        "-c:a", "aac", "-b:a", "160k",
         "-movflags", "+faststart",
         str(out),
     ]
