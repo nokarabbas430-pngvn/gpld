@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/18308/18308-720.mp4
+library: Mixkit
+slug: drawing-a-heart-on-a-foggy-window-on-a-rainy
+category: rain
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

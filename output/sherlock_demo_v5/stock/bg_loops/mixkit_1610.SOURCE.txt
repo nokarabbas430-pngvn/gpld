@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/1610/1610-720.mp4
+library: Mixkit
+slug: stars-in-space-background
+category: night
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

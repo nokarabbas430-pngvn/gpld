@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/3460/3460-720.mp4
+library: Mixkit
+slug: fire-particles-on-dark-background
+category: fire
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop
