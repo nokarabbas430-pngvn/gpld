@@ -6,6 +6,7 @@
   "bg_video": "/workspace/output/sherlock_demo_v5/stock/bg_mixkit_night_fog_9678.mp4",
   "demo": "/workspace/output/sherlock_demo_v5/agatha_cover_system/demo_styles_2min/01_mysterious_affair_at_styles_demo_2min.mp4",
   "artifact": "/opt/cursor/artifacts/01_mysterious_affair_at_styles_demo_2min.mp4",
-  "size_mb": 19.63,
-  "layout": "LEFT cover | RIGHT BBC title stack | live fog BG + smoke + gold audio bars"
+  "size_mb": 25.25,
+  "layout": "LEFT cover | RIGHT BBC title stack | live fog BG + smoke + Retro Audio Spectrum (white line)",
+  "audio_viz": "Retro Audio Spectrum \u2014 white showfreqs line + soft glow, below text"
 }

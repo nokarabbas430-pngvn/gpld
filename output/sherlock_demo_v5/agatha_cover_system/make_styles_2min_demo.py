@@ -150,13 +150,15 @@ def make_demo(ui_path: Path) -> Path:
         f"[bg][sm]overlay=0:0:format=auto[atmos];"
         f"[1:v]scale={VW}:{VH},format=rgba[ui];"
         f"[atmos][ui]overlay=0:0:format=auto[base];"
-        f"[3:a]aformat=channel_layouts=mono,volume=6,asplit=2[a1][a2];"
-        f"[a1]showfreqs=s=380x22:mode=bar:ascale=log:fscale=lin:"
-        f"win_size=2048:overlap=0.7:averaging=2:colors=0xD4AF6E[top];"
-        f"[a2]showfreqs=s=380x22:mode=bar:ascale=log:fscale=lin:"
-        f"win_size=2048:overlap=0.7:averaging=2:colors=0xD4AF6E,vflip[bot];"
-        f"[top][bot]vstack,format=rgba,colorchannelmixer=aa=0.88[viz];"
-        f"[base][viz]overlay=1160:990:format=auto,format=yuv420p[v]"
+        # InVideo-style "Retro Audio Spectrum": thin white frequency line (not gold mirrored bars)
+        f"[3:a]aformat=channel_layouts=mono,volume=9,"
+        f"showfreqs=s=560x90:mode=line:ascale=log:fscale=log:"
+        f"win_size=2048:overlap=0.85:averaging=1:colors=0xFFFFFF[sp];"
+        f"[sp]format=rgba,split=2[sp1][sp2];"
+        f"[sp1]gblur=sigma=2,colorchannelmixer=aa=0.45[glow];"
+        f"[sp2]colorchannelmixer=aa=0.98[core];"
+        f"[glow][core]overlay=0:0:format=auto[viz];"
+        f"[base][viz]overlay=1070:950:format=auto,format=yuv420p[v]"
     )
 
     subprocess.check_call(
@@ -203,7 +205,8 @@ def main():
         "demo": str(demo),
         "artifact": str(ART / "01_mysterious_affair_at_styles_demo_2min.mp4"),
         "size_mb": round(demo.stat().st_size / (1024 * 1024), 2),
-        "layout": "LEFT cover | RIGHT BBC title stack | live fog BG + smoke + gold audio bars",
+        "layout": "LEFT cover | RIGHT BBC title stack | live fog BG + smoke + Retro Audio Spectrum (white line)",
+        "audio_viz": "Retro Audio Spectrum — white showfreqs line + soft glow, below text",
     }
     (OUT / "manifest.json").write_text(json.dumps(info, indent=2))
     print("DONE", json.dumps(info, indent=2), flush=True)
