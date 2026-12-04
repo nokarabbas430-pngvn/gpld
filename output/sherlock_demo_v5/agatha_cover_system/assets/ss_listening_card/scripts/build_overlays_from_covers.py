@@ -16,7 +16,10 @@ FONTS = ROOT / "fonts"
 EPS = SYS / "series50_full" / "episodes.json"
 
 W, H = 1920, 1080
-SQ, SQ_X = 780, 72
+# Slightly smaller cover than classic SQ=780 so the side title column can
+# run at ~2× SS catalog sizes (MURDER ON ~300+, THE LINKS ~350+) without
+# overflowing the frame. layout_diagram.txt uses ~700 cover width.
+SQ, SQ_X = 680, 56
 SQ_Y = (H - SQ) // 2
 BEBAS = FONTS / "BebasNeue-Regular.ttf"
 SCRIPT = FONTS / "GreatVibes-Regular.ttf"
@@ -103,63 +106,85 @@ def build_one(ep: dict) -> Path | None:
     canvas.alpha_composite(shadow, (SQ_X - 8, SQ_Y + 10))
     canvas.alpha_composite(cover, (SQ_X, SQ_Y))
 
-    # Side text column (right of cover) — SS mechanism scale from
-    # listening-card/scripts/build_all_overlays.py + christie_catalog "right"
-    # (e.g. MURDER ON=165, THE LINKS=185, THE MYSTERIOUS=145, STYLES=185;
-    #  Great Vibes script=88; BBC blocks=42). Prior side sizes were too small
-    # (script 64 / title 88-62 / foot 28 / BBC 30).
-    TEXT_X = SQ_X + SQ + 48  # ~900
-    TEXT_W = W - TEXT_X - 40
+    # Side text column — LARGE titles (roughly 2× prior SS catalog 145–185).
+    # Cover narrowed (SQ=680) so MURDER ON / THE LINKS can approach ~300–360.
+    # Each line auto-fits down only if it would overflow the side width.
+    # Stack order matches SS/layout_diagram: BBC → TITLE lines → Agatha → footer
+    # so the title block dominates the vertical side area.
+    TEXT_X = SQ_X + SQ + 40  # ~776
+    TEXT_W = W - TEXT_X - 28  # ~1116
     TEXT_CX = TEXT_X + TEXT_W / 2
+    max_title_w = TEXT_W - 8
 
     lines = ep.get("title_lines") or [ep["title"].upper()]
     label = (ep.get("detective") or "FULL AUDIO").strip()
 
-    def side_title_size(line: str) -> int:
+    def side_title_target(line: str) -> int:
+        # ~2× christie_catalog "right" sizes (165→330, 185→370, 145→290)
         n = len(line)
         if n <= 6:
-            return 185
+            return 370
         if n <= 10:
-            return 165
+            return 360  # MURDER ON / THE LINKS class — width auto-caps longer lines
         if n <= 14:
-            return 145
+            return 290
         if n <= 18:
-            return 125
-        return 110
+            return 250
+        return 220
+
+    def fit_title_size(line: str, target: int) -> int:
+        for s in range(target, 80, -1):
+            bb = ImageFont.truetype(str(BEBAS), s).getbbox(line)
+            if (bb[2] - bb[0]) <= max_title_w:
+                return s
+        return 80
 
     def side_stroke(size: int) -> int:
+        if size >= 300:
+            return 16
+        if size >= 240:
+            return 14
         if size >= 180:
             return 12
-        if size >= 150:
-            return 11
-        if size >= 130:
-            return 10
-        return 9
+        return 10
 
-    script_font = ImageFont.truetype(str(SCRIPT), 88)  # was 64; SS side script
-    foot_font = ImageFont.truetype(str(BEBAS), 42)  # was 28
-    title_sizes = [side_title_size(line) for line in lines]
+    title_sizes = [fit_title_size(line, side_title_target(line)) for line in lines]
     title_fonts = [ImageFont.truetype(str(BEBAS), s) for s in title_sizes]
+    script_font = ImageFont.truetype(str(SCRIPT), 96)
+    foot_font = ImageFont.truetype(str(BEBAS), 48)
 
-    bbc_block = 42  # was 30
-    bbc_gap = 5
-    bbc_h = bbc_block
-    gap_after_bbc = 22
+    bbc_block, bbc_gap = 48, 6
+    gap_after_bbc = 28
+    gap_between_titles = 8
+    gap_after_titles = 28
+    gap_before_foot = 18
+
+    # Measure, then pack from near the top so titles fill the side.
     script_h = script_font.getbbox("Agatha Christie")[3] - script_font.getbbox("Agatha Christie")[1]
-    gap_after_script = 36
     title_block_h = 0
     for line, font in zip(lines, title_fonts):
         bb = font.getbbox(line)
-        title_block_h += (bb[3] - bb[1]) + 34  # SS uses +34 between metallic lines
-    gap_before_foot = 40
+        title_block_h += (bb[3] - bb[1]) + gap_between_titles
     foot_h = foot_font.getbbox(label)[3] - foot_font.getbbox(label)[1]
-    block_h = bbc_h + gap_after_bbc + script_h + gap_after_script + title_block_h + gap_before_foot + foot_h
-    y = max(40, int((H - block_h) / 2))
+    block_h = (
+        bbc_block
+        + gap_after_bbc
+        + title_block_h
+        + gap_after_titles
+        + script_h
+        + gap_before_foot
+        + foot_h
+    )
+    y = max(36, min(70, H - block_h - 36))
 
     bbc_total = 3 * bbc_block + 2 * bbc_gap
-    draw_bbc(canvas, int(TEXT_CX - bbc_total / 2), y, block=bbc_block, gap=bbc_gap, font_size=22)
-    y += bbc_h + gap_after_bbc
+    draw_bbc(canvas, int(TEXT_CX - bbc_total / 2), y, block=bbc_block, gap=bbc_gap, font_size=26)
+    y += bbc_block + gap_after_bbc
 
+    for line, font, size in zip(lines, title_fonts, title_sizes):
+        y = metallic(canvas, line, font, TEXT_CX, y, stroke_w=side_stroke(size)) + gap_between_titles
+
+    y += gap_after_titles - gap_between_titles
     cd = ImageDraw.Draw(canvas)
     cd.text(
         (TEXT_X + cx(TEXT_W, "Agatha Christie", script_font), y),
@@ -169,12 +194,8 @@ def build_one(ep: dict) -> Path | None:
         stroke_width=2,
         stroke_fill=(0, 0, 0, 200),
     )
-    y += script_h + gap_after_script
+    y += script_h + gap_before_foot
 
-    for line, font, size in zip(lines, title_fonts, title_sizes):
-        y = metallic(canvas, line, font, TEXT_CX, y, stroke_w=side_stroke(size)) + 34
-
-    y += max(0, gap_before_foot - 34)
     cd = ImageDraw.Draw(canvas)
     cd.text(
         (TEXT_X + cx(TEXT_W, label, foot_font), y),
@@ -185,6 +206,9 @@ def build_one(ep: dict) -> Path | None:
         stroke_fill=(0, 0, 0, 180),
     )
 
+    # Persist exact sizes used for this episode (for demo reports).
+    ep["_side_title_sizes"] = dict(zip(lines, title_sizes))
+
     OUT.mkdir(parents=True, exist_ok=True)
     out = OUT / f"{n:02d}-overlay.png"
     canvas.save(out)
@@ -194,13 +218,15 @@ def build_one(ep: dict) -> Path | None:
 def main():
     eps = json.loads(EPS.read_text())
     ok = 0
+    sizes = {}
     for ep in eps:
         p = build_one(ep)
         if p:
             ok += 1
-            print("OK", p.name)
+            sizes[f"{ep['n']:02d}"] = ep.get("_side_title_sizes", {})
+            print("OK", p.name, ep.get("_side_title_sizes"))
     print(f"overlays ready: {ok}/{len(eps)}")
-    (OUT / "_status.json").write_text(json.dumps({"ok": ok, "total": len(eps)}, indent=2))
+    (OUT / "_status.json").write_text(json.dumps({"ok": ok, "total": len(eps), "side_title_sizes": sizes}, indent=2))
 
 
 if __name__ == "__main__":
