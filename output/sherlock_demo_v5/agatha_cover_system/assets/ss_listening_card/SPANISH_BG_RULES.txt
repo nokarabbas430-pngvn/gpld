@@ -1,0 +1,6 @@
+Spanish / Christie listening-card background rules (user confirmed):
+1. EVERY episode must have a DIFFERENT background.
+2. Backgrounds must be non-copyright / stock ambient (mystery smoke, gold particles, nebula, purple smoke) — NOT cover-zoom, NOT weird green matrix "story" clips.
+3. Use B&W light mud/dust splatter effect (stock/fx/light_mud_splatter.png) at ~0.55 opacity — the soft grey dust, NOT black smoke.
+4. NO audio waveform logo at the bottom.
+5. Unique cover overlay per episode (already true).
