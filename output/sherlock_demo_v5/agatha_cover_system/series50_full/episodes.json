@@ -1,0 +1,702 @@
+[
+  {
+    "n": 1,
+    "title": "Mysterious Affair at Styles",
+    "yt": "6p-VuUf4mPY",
+    "title_lines": [
+      "THE MYSTERIOUS",
+      "AFFAIR AT",
+      "STYLES"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "01_mysterious_affair_at_styles_1080.jpg",
+    "bg_video": "mixkit_1164_loop.mp4",
+    "audio": "01_mysterious_affair_at_styles.mp3",
+    "out": "01_mysterious_affair_at_styles.mp4"
+  },
+  {
+    "n": 2,
+    "title": "Murder on the Links",
+    "yt": "rqHPJNRF_Dw",
+    "title_lines": [
+      "MURDER ON",
+      "THE LINKS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "02_murder_on_the_links_1080.jpg",
+    "bg_video": "mixkit_1610_loop.mp4",
+    "audio": "02_murder_on_the_links.mp3",
+    "out": "02_murder_on_the_links.mp4"
+  },
+  {
+    "n": 3,
+    "title": "The Adventure of the Christmas Pudding",
+    "yt": "-oKSCRFFQUc",
+    "title_lines": [
+      "THE ADVENTURE OF THE",
+      "CHRISTMAS PUDDING"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "03_the_adventure_of_the_christmas_pudding_1080.jpg",
+    "bg_video": "mixkit_1704_loop.mp4",
+    "audio": "03_the_adventure_of_the_christmas_pudding.mp3",
+    "out": "03_the_adventure_of_the_christmas_pudding.mp4"
+  },
+  {
+    "n": 4,
+    "title": "The Murder of Roger Ackroyd",
+    "yt": "OH6N9KxbAeM",
+    "title_lines": [
+      "THE MURDER OF",
+      "ROGER ACKROYD"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "04_the_murder_of_roger_ackroyd_1080.jpg",
+    "bg_video": "mixkit_18052_loop.mp4",
+    "audio": "04_the_murder_of_roger_ackroyd.mp3",
+    "out": "04_the_murder_of_roger_ackroyd.mp4"
+  },
+  {
+    "n": 5,
+    "title": "The Mystery of the Blue Train",
+    "yt": "pQYhM43H_FA",
+    "title_lines": [
+      "THE MYSTERY OF",
+      "THE BLUE TRAIN"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "05_the_mystery_of_the_blue_train_1080.jpg",
+    "bg_video": "mixkit_18308_loop.mp4",
+    "audio": "05_the_mystery_of_the_blue_train.mp3",
+    "out": "05_the_mystery_of_the_blue_train.mp4"
+  },
+  {
+    "n": 6,
+    "title": "Murder at the Vicarage",
+    "yt": "Ow0Fps0D3DM",
+    "title_lines": [
+      "MURDER AT",
+      "THE VICARAGE"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "06_murder_at_the_vicarage_1080.jpg",
+    "bg_video": "mixkit_18312_loop.mp4",
+    "audio": "06_murder_at_the_vicarage.mp3",
+    "out": "06_murder_at_the_vicarage.mp4"
+  },
+  {
+    "n": 7,
+    "title": "Giant's Bread",
+    "yt": "UkDrJlHam_c",
+    "title_lines": [
+      "GIANT'S",
+      "BREAD"
+    ],
+    "detective": "",
+    "cover": "07_giants_bread_1080.jpg",
+    "bg_video": "mixkit_1960_loop.mp4",
+    "audio": "07_giants_bread.mp3",
+    "out": "07_giants_bread.mp4"
+  },
+  {
+    "n": 8,
+    "title": "The Sittaford Mystery",
+    "yt": "oZeRtcj1_tA",
+    "title_lines": [
+      "THE SITTAFORD",
+      "MYSTERY"
+    ],
+    "detective": "",
+    "cover": "08_the_sittaford_mystery_1080.jpg",
+    "bg_video": "mixkit_1963_loop.mp4",
+    "audio": "08_the_sittaford_mystery.mp3",
+    "out": "08_the_sittaford_mystery.mp4"
+  },
+  {
+    "n": 9,
+    "title": "Peril at End House",
+    "yt": "boTpHWLFyrU",
+    "title_lines": [
+      "PERIL AT",
+      "END HOUSE"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "09_peril_at_end_house_1080.jpg",
+    "bg_video": "mixkit_1965_loop.mp4",
+    "audio": "09_peril_at_end_house.mp3",
+    "out": "09_peril_at_end_house.mp4"
+  },
+  {
+    "n": 10,
+    "title": "Lord Edgware Dies",
+    "yt": "feeFGnP6Xc8",
+    "title_lines": [
+      "LORD EDGWARE",
+      "DIES"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "10_lord_edgware_dies_1080.jpg",
+    "bg_video": "mixkit_1966_loop.mp4",
+    "audio": "10_lord_edgware_dies.mp3",
+    "out": "10_lord_edgware_dies.mp4"
+  },
+  {
+    "n": 11,
+    "title": "Murder on the Orient Express",
+    "yt": "sS7cWUg0T98",
+    "title_lines": [
+      "MURDER ON THE",
+      "ORIENT EXPRESS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "11_murder_on_the_orient_express_1080.jpg",
+    "bg_video": "mixkit_1967_loop.mp4",
+    "audio": "11_murder_on_the_orient_express.mp3",
+    "out": "11_murder_on_the_orient_express.mp4"
+  },
+  {
+    "n": 12,
+    "title": "Three Act Tragedy",
+    "yt": "Vno9lUKS-P4",
+    "title_lines": [
+      "THREE ACT",
+      "TRAGEDY"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "12_three_act_tragedy_1080.jpg",
+    "bg_video": "mixkit_1968_loop.mp4",
+    "audio": "12_three_act_tragedy.mp3",
+    "out": "12_three_act_tragedy.mp4"
+  },
+  {
+    "n": 13,
+    "title": "Death in the Clouds",
+    "yt": "9YGC-ZGxECY",
+    "title_lines": [
+      "DEATH IN",
+      "THE CLOUDS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "13_death_in_the_clouds_1080.jpg",
+    "bg_video": "mixkit_22728_loop.mp4",
+    "audio": "13_death_in_the_clouds.mp3",
+    "out": "13_death_in_the_clouds.mp4"
+  },
+  {
+    "n": 14,
+    "title": "ABC Murders",
+    "yt": "kYUVWPWTIGc",
+    "title_lines": [
+      "THE ABC",
+      "MURDERS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "14_abc_murders_1080.jpg",
+    "bg_video": "mixkit_22729_loop.mp4",
+    "audio": "14_abc_murders.mp3",
+    "out": "14_abc_murders.mp4"
+  },
+  {
+    "n": 15,
+    "title": "Murder in Mesopotamia",
+    "yt": "OWqlHCtOHNg",
+    "title_lines": [
+      "MURDER IN",
+      "MESOPOTAMIA"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "15_murder_in_mesopotamia_1080.jpg",
+    "bg_video": "mixkit_28341_loop.mp4",
+    "audio": "15_murder_in_mesopotamia.mp3",
+    "out": "15_murder_in_mesopotamia.mp4"
+  },
+  {
+    "n": 16,
+    "title": "Cards on the Table",
+    "yt": "K3DljR3r1Bg",
+    "title_lines": [
+      "CARDS ON",
+      "THE TABLE"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "16_cards_on_the_table_1080.jpg",
+    "bg_video": "mixkit_28342_loop.mp4",
+    "audio": "16_cards_on_the_table.mp3",
+    "out": "16_cards_on_the_table.mp4"
+  },
+  {
+    "n": 17,
+    "title": "Dumb Witness",
+    "yt": "AHDmTg5psoQ",
+    "title_lines": [
+      "DUMB",
+      "WITNESS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "17_dumb_witness_1080.jpg",
+    "bg_video": "mixkit_30605_loop.mp4",
+    "audio": "17_dumb_witness.mp3",
+    "out": "17_dumb_witness.mp4"
+  },
+  {
+    "n": 18,
+    "title": "Death on the Nile",
+    "yt": "cYBC7KeiC48",
+    "title_lines": [
+      "DEATH ON",
+      "THE NILE"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "18_death_on_the_nile_1080.jpg",
+    "bg_video": "mixkit_3460_loop.mp4",
+    "audio": "18_death_on_the_nile.mp3",
+    "out": "18_death_on_the_nile.mp4"
+  },
+  {
+    "n": 19,
+    "title": "Appointment with Death",
+    "yt": "fYYEXxPb9SU",
+    "title_lines": [
+      "APPOINTMENT",
+      "WITH DEATH"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "19_appointment_with_death_1080.jpg",
+    "bg_video": "mixkit_3463_loop.mp4",
+    "audio": "19_appointment_with_death.mp3",
+    "out": "19_appointment_with_death.mp4"
+  },
+  {
+    "n": 20,
+    "title": "Hercule Poirot's Christmas",
+    "yt": "MLpPDjvhSSs",
+    "title_lines": [
+      "HERCULE POIROT'S",
+      "CHRISTMAS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "20_hercule_poirots_christmas_1080.jpg",
+    "bg_video": "mixkit_34841_loop.mp4",
+    "audio": "20_hercule_poirots_christmas.mp3",
+    "out": "20_hercule_poirots_christmas.mp4"
+  },
+  {
+    "n": 21,
+    "title": "And Then There Were None",
+    "yt": "g-avZ0cJ9Iw",
+    "title_lines": [
+      "AND THEN THERE",
+      "WERE NONE"
+    ],
+    "detective": "",
+    "cover": "21_and_then_there_were_none_1080.jpg",
+    "bg_video": "mixkit_35013_loop.mp4",
+    "audio": "21_and_then_there_were_none.mp3",
+    "out": "21_and_then_there_were_none.mp4"
+  },
+  {
+    "n": 22,
+    "title": "Sad Cypress",
+    "yt": "BvA0-U_c-Bk",
+    "title_lines": [
+      "SAD",
+      "CYPRESS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "22_sad_cypress_1080.jpg",
+    "bg_video": "mixkit_39770_loop.mp4",
+    "audio": "22_sad_cypress.mp3",
+    "out": "22_sad_cypress.mp4"
+  },
+  {
+    "n": 23,
+    "title": "One Two Buckle My Shoe",
+    "yt": "V6eB17W64S0",
+    "title_lines": [
+      "ONE TWO",
+      "BUCKLE MY SHOE"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "23_one_two_buckle_my_shoe_1080.jpg",
+    "bg_video": "mixkit_40047_loop.mp4",
+    "audio": "23_one_two_buckle_my_shoe.mp3",
+    "out": "23_one_two_buckle_my_shoe.mp4"
+  },
+  {
+    "n": 24,
+    "title": "Evil Under the Sun",
+    "yt": "0xerO-_u3Eg",
+    "title_lines": [
+      "EVIL UNDER",
+      "THE SUN"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "24_evil_under_the_sun_1080.jpg",
+    "bg_video": "mixkit_4064_loop.mp4",
+    "audio": "24_evil_under_the_sun.mp3",
+    "out": "24_evil_under_the_sun.mp4"
+  },
+  {
+    "n": 25,
+    "title": "Body in the Library",
+    "yt": "YS0UFxucsBA",
+    "title_lines": [
+      "THE BODY IN",
+      "THE LIBRARY"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "25_body_in_the_library_1080.jpg",
+    "bg_video": "mixkit_4331_loop.mp4",
+    "audio": "25_body_in_the_library.mp3",
+    "out": "25_body_in_the_library.mp4"
+  },
+  {
+    "n": 26,
+    "title": "Five Little Pigs",
+    "yt": "uG7Z95i4Z-k",
+    "title_lines": [
+      "FIVE LITTLE",
+      "PIGS"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "26_five_little_pigs_1080.jpg",
+    "bg_video": "mixkit_4332_loop.mp4",
+    "audio": "26_five_little_pigs.mp3",
+    "out": "26_five_little_pigs.mp4"
+  },
+  {
+    "n": 27,
+    "title": "The Moving Finger",
+    "yt": "XB5IMm5UEeg",
+    "title_lines": [
+      "THE MOVING",
+      "FINGER"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "27_the_moving_finger_1080.jpg",
+    "bg_video": "mixkit_4422_loop.mp4",
+    "audio": "27_the_moving_finger.mp3",
+    "out": "27_the_moving_finger.mp4"
+  },
+  {
+    "n": 28,
+    "title": "Towards Zero",
+    "yt": "0Y8HT3ugyI4",
+    "title_lines": [
+      "TOWARDS",
+      "ZERO"
+    ],
+    "detective": "",
+    "cover": "28_towards_zero_1080.jpg",
+    "bg_video": "mixkit_45020_loop.mp4",
+    "audio": "28_towards_zero.mp3",
+    "out": "28_towards_zero.mp4"
+  },
+  {
+    "n": 29,
+    "title": "Absent in the Spring",
+    "yt": "9infdqjBUDo",
+    "title_lines": [
+      "ABSENT IN",
+      "THE SPRING"
+    ],
+    "detective": "",
+    "cover": "29_absent_in_the_spring_1080.jpg",
+    "bg_video": "mixkit_45298_loop.mp4",
+    "audio": "29_absent_in_the_spring.mp3",
+    "out": "29_absent_in_the_spring.mp4"
+  },
+  {
+    "n": 30,
+    "title": "Sparkling Cyanide",
+    "yt": "pN9EEtspGzE",
+    "title_lines": [
+      "SPARKLING",
+      "CYANIDE"
+    ],
+    "detective": "",
+    "cover": "30_sparkling_cyanide_1080.jpg",
+    "bg_video": "mixkit_45600_loop.mp4",
+    "audio": "30_sparkling_cyanide.mp3",
+    "out": "30_sparkling_cyanide.mp4"
+  },
+  {
+    "n": 31,
+    "title": "Taken at the Flood",
+    "yt": "LtwF4dM8b-E",
+    "title_lines": [
+      "TAKEN AT",
+      "THE FLOOD"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "31_taken_at_the_flood_1080.jpg",
+    "bg_video": "mixkit_45676_loop.mp4",
+    "audio": "31_taken_at_the_flood.mp3",
+    "out": "31_taken_at_the_flood.mp4"
+  },
+  {
+    "n": 32,
+    "title": "The Rose and the Yew Tree",
+    "yt": "UkceJIcwy1Y",
+    "title_lines": [
+      "THE ROSE AND",
+      "THE YEW TREE"
+    ],
+    "detective": "",
+    "cover": "32_the_rose_and_the_yew_tree_1080.jpg",
+    "bg_video": "mixkit_46119_loop.mp4",
+    "audio": "32_the_rose_and_the_yew_tree.mp3",
+    "out": "32_the_rose_and_the_yew_tree.mp4"
+  },
+  {
+    "n": 33,
+    "title": "Crooked House",
+    "yt": "mNc_b2ilpDQ",
+    "title_lines": [
+      "CROOKED",
+      "HOUSE"
+    ],
+    "detective": "",
+    "cover": "33_crooked_house_1080.jpg",
+    "bg_video": "mixkit_47655_loop.mp4",
+    "audio": "33_crooked_house.mp3",
+    "out": "33_crooked_house.mp4"
+  },
+  {
+    "n": 34,
+    "title": "A Murder is Announced",
+    "yt": "rNT5ACF3Vyk",
+    "title_lines": [
+      "A MURDER IS",
+      "ANNOUNCED"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "34_a_murder_is_announced_1080.jpg",
+    "bg_video": "mixkit_48288_loop.mp4",
+    "audio": "34_a_murder_is_announced.mp3",
+    "out": "34_a_murder_is_announced.mp4"
+  },
+  {
+    "n": 35,
+    "title": "Mrs McGinty's Dead",
+    "yt": "THipe8ghL-o",
+    "title_lines": [
+      "MRS MCGINTY'S",
+      "DEAD"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "35_mrs_mcgintys_dead_1080.jpg",
+    "bg_video": "mixkit_50861_loop.mp4",
+    "audio": "35_mrs_mcgintys_dead.mp3",
+    "out": "35_mrs_mcgintys_dead.mp4"
+  },
+  {
+    "n": 36,
+    "title": "They Do It With Mirrors",
+    "yt": "TCvYukELbrU",
+    "title_lines": [
+      "THEY DO IT",
+      "WITH MIRRORS"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "36_they_do_it_with_mirrors_1080.jpg",
+    "bg_video": "mixkit_50936_loop.mp4",
+    "audio": "36_they_do_it_with_mirrors.mp3",
+    "out": "36_they_do_it_with_mirrors.mp4"
+  },
+  {
+    "n": 37,
+    "title": "After the Funeral",
+    "yt": "eIgLAd_W3Tk",
+    "title_lines": [
+      "AFTER THE",
+      "FUNERAL"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "37_after_the_funeral_1080.jpg",
+    "bg_video": "mixkit_50942_loop.mp4",
+    "audio": "37_after_the_funeral.mp3",
+    "out": "37_after_the_funeral.mp4"
+  },
+  {
+    "n": 38,
+    "title": "A Pocketful of Rye",
+    "yt": "0it1ejvIR7g",
+    "title_lines": [
+      "A POCKETFUL",
+      "OF RYE"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "38_a_pocketful_of_rye_1080.jpg",
+    "bg_video": "mixkit_50943_loop.mp4",
+    "audio": "38_a_pocketful_of_rye.mp3",
+    "out": "38_a_pocketful_of_rye.mp4"
+  },
+  {
+    "n": 39,
+    "title": "Dead Man's Folly",
+    "yt": "zQR6GqHyvkM",
+    "title_lines": [
+      "DEAD MAN'S",
+      "FOLLY"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "39_dead_mans_folly_1080.jpg",
+    "bg_video": "mixkit_50945_loop.mp4",
+    "audio": "39_dead_mans_folly.mp3",
+    "out": "39_dead_mans_folly.mp4"
+  },
+  {
+    "n": 40,
+    "title": "4.50 from Paddington",
+    "yt": "gZMoEKKaQE4",
+    "title_lines": [
+      "4.50 FROM",
+      "PADDINGTON"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "40_450_from_paddington_1080.jpg",
+    "bg_video": "mixkit_50951_loop.mp4",
+    "audio": "40_450_from_paddington.mp3",
+    "out": "40_450_from_paddington.mp4"
+  },
+  {
+    "n": 41,
+    "title": "Ordeal by Innocence",
+    "yt": "ubnmMlWV6vA",
+    "title_lines": [
+      "ORDEAL BY",
+      "INNOCENCE"
+    ],
+    "detective": "",
+    "cover": "41_ordeal_by_innocence_1080.jpg",
+    "bg_video": "mixkit_50956_loop.mp4",
+    "audio": "41_ordeal_by_innocence.mp3",
+    "out": "41_ordeal_by_innocence.mp4"
+  },
+  {
+    "n": 42,
+    "title": "Pale Horse",
+    "yt": "guRDAb92c9Y",
+    "title_lines": [
+      "THE PALE",
+      "HORSE"
+    ],
+    "detective": "",
+    "cover": "42_pale_horse_1080.jpg",
+    "bg_video": "mixkit_50957_loop.mp4",
+    "audio": "42_pale_horse.mp3",
+    "out": "42_pale_horse.mp4"
+  },
+  {
+    "n": 43,
+    "title": "The Mirror Crack'd from Side to Side",
+    "yt": "IcbRpFm48AQ",
+    "title_lines": [
+      "THE MIRROR CRACK'D",
+      "FROM SIDE TO SIDE"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "43_the_mirror_crackd_1080.jpg",
+    "bg_video": "mixkit_8461_loop.mp4",
+    "audio": "43_the_mirror_crackd.mp3",
+    "out": "43_the_mirror_crackd.mp4"
+  },
+  {
+    "n": 44,
+    "title": "Caribbean Mystery",
+    "yt": "0hnwPK1Fal4",
+    "title_lines": [
+      "A CARIBBEAN",
+      "MYSTERY"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "44_caribbean_mystery_1080.jpg",
+    "bg_video": "mixkit_1164_loop.mp4",
+    "audio": "44_caribbean_mystery.mp3",
+    "out": "44_caribbean_mystery.mp4"
+  },
+  {
+    "n": 45,
+    "title": "At Bertram's Hotel",
+    "yt": "NvNqq5Ocfng",
+    "title_lines": [
+      "AT BERTRAM'S",
+      "HOTEL"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "45_at_bertrams_hotel_1080.jpg",
+    "bg_video": "mixkit_1610_loop.mp4",
+    "audio": "45_at_bertrams_hotel.mp3",
+    "out": "45_at_bertrams_hotel.mp4"
+  },
+  {
+    "n": 46,
+    "title": "Endless Night",
+    "yt": "2GE-nDiwGj8",
+    "title_lines": [
+      "ENDLESS",
+      "NIGHT"
+    ],
+    "detective": "",
+    "cover": "46_endless_night_1080.jpg",
+    "bg_video": "mixkit_1704_loop.mp4",
+    "audio": "46_endless_night.mp3",
+    "out": "46_endless_night.mp4"
+  },
+  {
+    "n": 47,
+    "title": "Hallowe'en Night",
+    "yt": "LmtKZF04ql8",
+    "title_lines": [
+      "HALLOWE'EN",
+      "NIGHT"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "47_halloween_night_1080.jpg",
+    "bg_video": "mixkit_18052_loop.mp4",
+    "audio": "47_halloween_night.mp3",
+    "out": "47_halloween_night.mp4"
+  },
+  {
+    "n": 48,
+    "title": "Nemesis",
+    "yt": "jA5MrGmA9O4",
+    "title_lines": [
+      "NEMESIS"
+    ],
+    "detective": "MISS MARPLE",
+    "cover": "48_nemesis_1080.jpg",
+    "bg_video": "mixkit_18308_loop.mp4",
+    "audio": "48_nemesis.mp3",
+    "out": "48_nemesis.mp4"
+  },
+  {
+    "n": 49,
+    "title": "Elephants Can Remember",
+    "yt": "qRTfWz0o-QE",
+    "title_lines": [
+      "ELEPHANTS CAN",
+      "REMEMBER"
+    ],
+    "detective": "HERCULE POIROT IN",
+    "cover": "49_elephants_can_remember_1080.jpg",
+    "bg_video": "mixkit_18312_loop.mp4",
+    "audio": "49_elephants_can_remember.mp3",
+    "out": "49_elephants_can_remember.mp4"
+  },
+  {
+    "n": 50,
+    "title": "In a Glass Darkly",
+    "yt": "AUslIRYqqk4",
+    "title_lines": [
+      "IN A GLASS",
+      "DARKLY"
+    ],
+    "detective": "",
+    "cover": "50_in_a_glass_darkly_1080.jpg",
+    "bg_video": "mixkit_1960_loop.mp4",
+    "audio": "50_in_a_glass_darkly.mp3",
+    "out": "50_in_a_glass_darkly.mp4"
+  }
+]

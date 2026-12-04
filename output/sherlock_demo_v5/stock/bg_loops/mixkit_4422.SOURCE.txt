@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/4422/4422-720.mp4
+library: Mixkit
+slug: thunderstorm-at-night
+category: night
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop

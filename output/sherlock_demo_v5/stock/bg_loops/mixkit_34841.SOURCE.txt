@@ -1,0 +1,6 @@
+source_url: https://assets.mixkit.co/videos/34841/34841-720.mp4
+library: Mixkit
+slug: mysterious-forest-with-a-lake-and-mist
+category: fog
+license: Mixkit License — free commercial/YouTube; no attribution required.
+derived: 10s 1280x720 loop
