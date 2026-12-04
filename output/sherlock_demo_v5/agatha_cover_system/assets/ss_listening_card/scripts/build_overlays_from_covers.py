@@ -88,48 +88,76 @@ def build_one(ep: dict) -> Path | None:
         print(f"SKIP {n:02d} missing cover {cover_name}")
         return None
 
+    # Cover art only — GoFile covers already have baked-in title text.
+    # Do NOT draw BBC / author / title / footer on top of the cover square.
     story = Image.open(art).convert("RGBA").resize((SQ, SQ), Image.Resampling.LANCZOS)
-    dim = Image.new("RGBA", (SQ, SQ), (0, 0, 0, 70))
+    dim = Image.new("RGBA", (SQ, SQ), (0, 0, 0, 40))
     cover = Image.alpha_composite(story, dim)
 
-    bbc_total = 3 * 30 + 2 * 4
-    draw_bbc(cover, (SQ - bbc_total) // 2, 28)
-    cd = ImageDraw.Draw(cover)
-    script_cover = ImageFont.truetype(str(SCRIPT), 72)
-    script_y = 78
-    cd.text(
-        (cx(SQ, "Agatha Christie", script_cover), script_y),
-        "Agatha Christie",
-        font=script_cover,
-        fill=(255, 255, 255, 255),
-        stroke_width=2,
-        stroke_fill=(0, 0, 0, 200),
-    )
-
-    lines = ep.get("title_lines") or [ep["title"].upper()]
-    y = 200
-    for line in lines:
-        size = 96 if len(line) <= 14 else (82 if len(line) <= 20 else 70)
-        font = ImageFont.truetype(str(BEBAS), size)
-        y = metallic(cover, line, font, SQ / 2, y, stroke_w=3) + 6
-
-    # bottom strip
-    strip_h = 54
-    strip = Image.new("RGBA", (SQ, strip_h), (0, 0, 0, 140))
-    cover.alpha_composite(strip, (0, SQ - strip_h - 14))
-    cd = ImageDraw.Draw(cover)
-    foot = ImageFont.truetype(str(BEBAS), 28)
-    label = (ep.get("detective") or "FULL AUDIO").strip()
-    cd.text((cx(SQ, label, foot), SQ - strip_h - 4), label, font=foot, fill=(255, 255, 255, 230))
-
     canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    # soft shadow
+    # soft shadow behind cover
     shadow = Image.new("RGBA", (SQ + 40, SQ + 40), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     sd.rounded_rectangle([10, 10, SQ + 20, SQ + 20], radius=8, fill=(0, 0, 0, 160))
     shadow = shadow.filter(ImageFilter.GaussianBlur(18))
     canvas.alpha_composite(shadow, (SQ_X - 8, SQ_Y + 10))
     canvas.alpha_composite(cover, (SQ_X, SQ_Y))
+
+    # Side text column (right of cover), vertically centered in the frame.
+    TEXT_X = SQ_X + SQ + 56  # ~908
+    TEXT_W = W - TEXT_X - 48
+    TEXT_CX = TEXT_X + TEXT_W / 2
+
+    lines = ep.get("title_lines") or [ep["title"].upper()]
+    label = (ep.get("detective") or "FULL AUDIO").strip()
+
+    # Measure block height, then place so the block is vertically centered.
+    script_font = ImageFont.truetype(str(SCRIPT), 64)
+    foot_font = ImageFont.truetype(str(BEBAS), 28)
+    title_fonts = []
+    for line in lines:
+        size = 88 if len(line) <= 14 else (74 if len(line) <= 20 else 62)
+        title_fonts.append(ImageFont.truetype(str(BEBAS), size))
+
+    bbc_h = 30
+    gap_after_bbc = 18
+    script_h = script_font.getbbox("Agatha Christie")[3] - script_font.getbbox("Agatha Christie")[1]
+    gap_after_script = 28
+    title_block_h = 0
+    for line, font in zip(lines, title_fonts):
+        bb = font.getbbox(line)
+        title_block_h += (bb[3] - bb[1]) + 10
+    gap_before_foot = 36
+    foot_h = foot_font.getbbox(label)[3] - foot_font.getbbox(label)[1]
+    block_h = bbc_h + gap_after_bbc + script_h + gap_after_script + title_block_h + gap_before_foot + foot_h
+    y = int((H - block_h) / 2)
+
+    bbc_total = 3 * 30 + 2 * 4
+    draw_bbc(canvas, int(TEXT_CX - bbc_total / 2), y)
+    y += bbc_h + gap_after_bbc
+
+    cd = ImageDraw.Draw(canvas)
+    cd.text(
+        (TEXT_X + cx(TEXT_W, "Agatha Christie", script_font), y),
+        "Agatha Christie",
+        font=script_font,
+        fill=(255, 255, 255, 255),
+        stroke_width=2,
+        stroke_fill=(0, 0, 0, 200),
+    )
+    y += script_h + gap_after_script
+
+    for line, font in zip(lines, title_fonts):
+        y = metallic(canvas, line, font, TEXT_CX, y, stroke_w=3) + 8
+
+    y += gap_before_foot - 8
+    cd = ImageDraw.Draw(canvas)
+    cd.text(
+        (TEXT_X + cx(TEXT_W, label, foot_font), y),
+        label,
+        font=foot_font,
+        fill=(255, 255, 255, 230),
+    )
 
     OUT.mkdir(parents=True, exist_ok=True)
     out = OUT / f"{n:02d}-overlay.png"
