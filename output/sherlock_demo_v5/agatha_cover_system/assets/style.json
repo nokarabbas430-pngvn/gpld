@@ -1,0 +1,89 @@
+{
+  "name": "agatha_listening_plate_v1",
+  "locked_from": "ep01_approved",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 20,
+    "pix_fmt": "yuv420p"
+  },
+  "encode": {
+    "video_codec": "libx264",
+    "preset_fast": "ultrafast",
+    "preset_default": "veryfast",
+    "crf": 24,
+    "audio_codec": "aac",
+    "audio_bitrate": "160k",
+    "atempo": 0.97,
+    "workers_max": 3,
+    "loop_plate_seconds": 12
+  },
+  "paths": {
+    "covers": "agatha_cover_system/covers",
+    "audio": "agatha_cover_system/audio",
+    "bg_loops": "stock/bg_loops",
+    "smoke": "stock/smoke.mp4",
+    "fonts": "fonts",
+    "episodes_json": "agatha_cover_system/series50_full/episodes.json",
+    "out_full": "agatha_cover_system/series50_full/full",
+    "out_ui": "agatha_cover_system/series50_full/ui",
+    "out_loops": "agatha_cover_system/series50_full/loops"
+  },
+  "fonts": {
+    "title": { "file": "Anton-Regular.ttf", "size_long": 82, "size_short": 96, "max_chars_for_large": 18 },
+    "series": { "file": "Oswald-SemiBold.ttf", "size": 28 },
+    "detective": { "file": "Oswald-SemiBold.ttf", "size": 24 },
+    "author": { "file": "GreatVibes-Regular.ttf", "size": 88 },
+    "footer": { "file": "Oswald-SemiBold.ttf", "size": 22 }
+  },
+  "colors": {
+    "white": [255, 255, 255, 255],
+    "gold": [212, 175, 110, 255],
+    "gold_hex": "#D4AF6E",
+    "ink_shadow": [0, 0, 0, 230]
+  },
+  "cover": {
+    "size": 700,
+    "x": 70,
+    "y_centered": true,
+    "shadow_blur": 22,
+    "shadow_offset": [ -6, 14 ]
+  },
+  "text_panel": {
+    "veil_start_x": 780,
+    "text_center_x": 1350,
+    "gold_rule_half_width": 120,
+    "gold_rule_height": 2
+  },
+  "background": {
+    "unique_per_episode": true,
+    "gblur_sigma": 14,
+    "gblur_steps": 2,
+    "brightness": -0.16,
+    "contrast": 1.12,
+    "saturation": 0.62,
+    "smoke_alpha": 0.16
+  },
+  "eq_bars": {
+    "style": "mirrored_gold_showfreqs",
+    "forbidden": "jagged_white_oscilloscope",
+    "color": "0xD4AF6E",
+    "bar_size": "560x42",
+    "overlay_x": 1040,
+    "overlay_y": 960,
+    "alpha": 0.95,
+    "viz_volume_boost": 10
+  },
+  "text_stack_order": [
+    "series_eyebrow",
+    "detective_line_optional",
+    "title_lines",
+    "gold_rule",
+    "author_brand",
+    "footer_sub"
+  ],
+  "delivery": {
+    "gofile": "single_folder_all_videos",
+    "skip_reencode_if_ok": [1]
+  }
+}

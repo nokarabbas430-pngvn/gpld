@@ -1,0 +1,22 @@
+1920 x 1080 listening plate (locked)
+
++------------------------------------------------------------------+
+|  [Mixkit BG full-bleed — blurred / darkened / unique per ep]     |
+|                                                                  |
+|   +-----------+          SERIES EYEBROW (white, Oswald 28)       |
+|   |           |          DETECTIVE LINE (gold, optional)         |
+|   |  COVER    |          TITLE LINE 1                            |
+|   |  700x700  |          TITLE LINE 2   (Anton, white)           |
+|   |  x=70     |          TITLE LINE 3                            |
+|   |  y=center |          ——— gold rule ———                       |
+|   |           |          Agatha Christie (GreatVibes)            |
+|   +-----------+          footer sub (Oswald 22)                  |
+|                                                                  |
+|                         [==== GOLD EQ BARS mirrored ====]        |
+|                         overlay @ x=1040 y=960  (560x84 total)   |
++------------------------------------------------------------------+
+
+Right text center ≈ x=1350
+Dark veil starts ≈ x=780
+Audio: atempo=0.97
+Output: one GoFile folder for all finished mp4s
